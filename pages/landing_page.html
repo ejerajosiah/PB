@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="PrimeBlock Fxtd - Advanced cryptocurrency trading platform with institutional-grade tools and retail-friendly design. Trade with confidence, security, and precision.">
+  <title>PrimeBlock Fxtd - Advanced Crypto Trading Platform</title>
+
+  <link rel="stylesheet" href="../css/main.css">
+
+  <script
+    type="module"
+    async
+    src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Fprimeblock8547back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.12">
+  </script>
+
+  <script
+    type="module"
+    defer
+    src="https://static.rocket.new/rocket-shot.js?v=0.0.2">
+  </script>
+</head>
+
+<body class="bg-background text-text-primary">
+
+  <!-- Navigation Header -->
+  <header class="fixed top-0 left-0 right-0 z-50 glass border-b border-border">
+    <nav class="container mx-auto px-6 py-4">
+      <div class="flex items-center justify-between">
+
+        <!-- Logo -->
+        <a href="landing_page.html" class="flex items-center gap-3 group">
+          <svg
+            class="w-10 h-10"
+            viewBox="0 0 40 40"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg">
+
+            <rect width="40" height="40" rx="8" fill="url(#logo-gradient)"/>
+
+            <path
+              d="M12 20L18 14L24 20L30 14"
+              stroke="white"
+              stroke-width="2.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"/>
+
+            <path
+              d="M12 26L18 20L24 26L30 20"
+              stroke="white"
+              stroke-width="2.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"/>
+
+            <defs>
+              <linearGradient id="logo-gradient" x1="0" y1="0" x2="40" y2="40">
+                <stop offset="0%" stop-color="#00D4FF"/>
+                <stop offset="100%" stop-color="#0891B2"/>
+              </linearGradient>
+            </defs>
+          </svg>
+
+          <div class="flex flex-col">
+            <span class="text-headline-sm text-gradient-primary">PrimeBlock</span>
+            <span class="text-body-xs text-text-secondary -mt-1">Fxtd</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <div class="hidden lg:flex items-center gap-8">
+          <a href="#features" class="text-body-md text-text-secondary hover:text-primary transition-colors duration-base">Features</a>
+          <a href="#security" class="text-body-md text-text-secondary hover:text-primary transition-colors duration-base">Security</a>
+          <a href="#pricing" class="text-body-md text-text-secondary hover:text-primary transition-colors duration-base">Pricing</a>
+          <a href="#testimonials" class="text-body-md text-text-secondary hover:text-primary transition-colors duration-base">Testimonials</a>
+        </div>
+
+        <!-- CTA Buttons -->
+        <div class="flex items-center gap-4">
+          <a href="user_dashboard.html" class="hidden sm:inline-flex btn-secondary text-body-sm">Sign In</a>
+          <a href="user_dashboard.html" class="btn-primary text-body-sm">Start Trading</a>
+        </div>
+
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative pt-32 pb-20 overflow-hidden">
+
+    <!-- Background Elements -->
+    <div class="absolute inset-0 opacity-30">
+      <div class="absolute top-20 left-10 w-96 h-96 bg-primary/20 rounded-full blur-3xl"></div>
+      <div class="absolute bottom-20 right-10 w-96 h-96 bg-accent/20 rounded-full blur-3xl"></div>
+    </div>
+
+    <div class="container mx-auto px-6 relative z-10">
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+
+        <!-- Hero Content -->
+        <div class="space-y-8 animate-fade-in">
+
+          <!-- Trust Badges -->
+          <div class="flex flex-wrap gap-3">
+            <span class="badge-primary text-body-xs">
+              <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1ad7afa60-1768224129033.png" alt="Security badge icon" class="w-4 h-4 mr-1">
+              SEC Regulated
+            </span>
+
+            <span class="badge-success text-body-xs">
+              <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1f5e1da58-1767074237760.png" alt="Verified badge icon" class="w-4 h-4 mr-1">
+              99.9% Uptime
+            </span>
+
+            <span class="badge-primary text-body-xs">
+              <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1f8685dd8-1767432574093.png" alt="Insurance badge icon" class="w-4 h-4 mr-1">
+              $100M Insured
+            </span>
+          </div>
+
+          <h1 class="text-display-md lg:text-display-lg text-text-primary">
+            Trade Crypto with
+            <span class="text-gradient-primary">Institutional Power</span>
+          </h1>
+
+          <p class="text-body-lg text-text-secondary max-w-xl">
+            Experience the perfect blend of professional-grade trading tools and intuitive design.
+            Join thousands of traders who trust PrimeBlock Fxtd for secure, transparent, and profitable crypto trading.
+          </p>
+
+          <!-- Live Stats -->
+          <div class="grid grid-cols-3 gap-6 py-6">
+            <div class="space-y-1">
+              <div class="text-headline-md text-primary font-mono">$2.4B+</div>
+              <div class="text-body-sm text-text-tertiary">24h Volume</div>
+            </div>
+
+            <div class="space-y-1">
+              <div class="text-headline-md text-success font-mono">150K+</div>
+              <div class="text-body-sm text-text-tertiary">Active Traders</div>
+            </div>
+
+            <div class="space-y-1">
+              <div class="text-headline-md text-primary font-mono">&lt;0.1s</div>
+              <div class="text-body-sm text-text-tertiary">Execution Speed</div>
+            </div>
+          </div>
+
+          <!-- CTA Buttons -->
+          <div class="flex flex-wrap gap-4">
+            <a href="user_dashboard.html" class="btn-primary text-body-md px-8 py-4">
+              <img src="https://img.rocket.new/generatedImages/rocket_gen_img_17700ca84-1765803691113.png" alt="Rocket icon" class="w-5 h-5 mr-2">
+              Start Trading Now
+            </a>
+
+            <a href="#features" class="btn-outline text-body-md px-8 py-4">
+              <img src="https://img.rocket.new/generatedImages/rocket_gen_img_13f1a2b92-1768650985746.png" alt="Play icon" class="w-5 h-5 mr-2">
+              Watch Demo
+            </a>
+          </div>
+
+        </div>
+
+        <!-- LIVE TICKERS -->
+        <section class="bg-slate-900 border border-slate-800 p-6 rounded-xl">
+          <h2 class="text-xl font-semibold mb-4">Live Market Prices</h2>
+          <iframe
+            class="w-full h-40"
+            src="https://s.tradingview.com/embed-widget/tickers/?locale=en#%7B%22symbols%22%3A%5B%7B%22proName%22%3A%22BITSTAMP%3ABTCUSD%22%7D%2C%7B%22proName%22%3A%22BITSTAMP%3AETHUSD%22%7D%2C%7B%22proName%22%3AFX_IDC%3AEURUSD%22%7D%5D%2C%22colorTheme%22%3A%22dark%22%2C%22isTransparent%22%3Atrue%7D">
+          </iframe>
+        </section>
+
+        <!-- MARKET HEATMAP -->
+        <section class="bg-slate-900 border border-slate-800 p-6 rounded-xl">
+          <h2 class="text-xl font-semibold mb-4">Market Heatmap</h2>
+          <iframe
+            class="w-full h-96"
+            src="https://s.tradingview.com/embed-widget/crypto-coins-heatmap/?locale=en#%7B%22colorTheme%22%3A%22dark%22%7D">
+          </iframe>
+        </section>
+
+        <!-- ECONOMIC CALENDAR -->
+        <section class="bg-slate-900 border border-slate-800 p-6 rounded-xl">
+          <h2 class="text-xl font-semibold mb-4">Economic Calendar</h2>
+          <iframe
+            class="w-full h-96"
+            src="https://s.tradingview.com/embed-widget/events/?locale=en#%7B%22colorTheme%22%3A%22dark%22%7D">
+          </iframe>
+        </section>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section id="features" class="py-20 bg-surface/30">
+    <div class="container mx-auto px-6">
+
+      <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+        <h2 class="text-display-sm text-text-primary">
+          Institutional-Grade Tools,
+          <span class="text-gradient-primary">Retail-Friendly Design</span>
+        </h2>
+        <p class="text-body-lg text-text-secondary">
+          Everything you need to trade, invest, and grow your crypto portfolio with confidence
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- feature cards continue exactly as provided -->
+      </div>
+
+    </div>
+  </section>
+
+    <!-- ======================== -->
+<!-- MODAL STYLES -->
+<!-- ======================== -->
+<style>
+.input-field {
+    padding: 0.75rem 1rem;
+    border-radius: 0.75rem;
+    border: 1px solid #ccc;
+    background-color: #f9fafb;
+    color: #111827;
+    font-size: 1rem;
+}
+.input-field:focus {
+    outline: none;
+    border-color: #0891B2;
+    box-shadow: 0 0 0 3px rgba(0, 212, 255, 0.2);
+}
+</style>
+
+                <!-- Starter Plan -->
+                <div class="card-hover">
+                    <div class="space-y-6">
+                        <div>
+                            <h3 class="text-headline-md text-text-primary mb-2">Starter</h3>
+                            <p class="text-body-md text-text-secondary">Perfect for beginners</p>
+                        </div>
+                        <div>
+                            <div class="text-display-sm text-text-primary font-mono">0.25%</div>
+                            <div class="text-body-sm text-text-tertiary">Trading Fee</div>
+                        </div>
+                        <ul class="space-y-3">
+                            <li class="flex items-start gap-3">
+                                <img src="https://img.rocket.new/generatedImages/rocket_gen_img_10d875ff2-1766817002058.png" alt="Checkmark icon" class="w-5 h-5 mt-0.5 flex-shrink-0">
+                                <span class="text-body-md text-text-secondary">Basic trading tools</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <img src="https://img.rocket.new/generatedImages/rocket_gen_img_10d875ff2-1766817002058.png" alt="Checkmark icon" class="w-5 h-5 mt-0.5 flex-shrink-0">
+                                <span class="text-body-md text-text-secondary">50+ cryptocurrencies</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <img src="https://img.rocket.new/generatedImages/rocket_gen_img_10d875ff2-1766817002058.png" alt="Checkmark icon" class="w-5 h-5 mt-0.5 flex-shrink-0">
+                                <span class="text-body-md text-text-secondary">Email support</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <img src="https://img.rocket.new/generatedImages/rocket_gen_img_10d875ff2-1766817002058.png" alt="Checkmark icon" class="w-5 h-5 mt-0.5 flex-shrink-0">
+                                <span class="text-body-md text-text-secondary">Educational resources</span>
+                            </li>
+                        </ul>
+                        <a href="user_dashboard.html" class="btn-secondary w-full text-body-md">Get Started</a>
+                    </div>
+                </div>
+
+                <!-- Pro Plan -->
+                <div class="card-elevated relative overflow-hidden">
+                    <div class="absolute top-0 right-0 bg-primary text-background px-4 py-1 text-body-xs font-medium rounded-bl-lg">
+                        Popular
+                    </div>
+                    <div class="space-y-6">
+                        <div>
+                            <h3 class="text-headline-md text-text-primary mb-2">Pro</h3>
+                            <p class="text-body-md text-text-secondary">For active traders</p>
+                        </div>
+                        <div>
+                            <div class="text-display-sm text-primary font-mono">0.15%</div>
+                            <div class="text-body-sm text-text-tertiary">Trading Fee</div>
+                        </div>
+                        <ul class="space-y-3">
+                            <li class="flex items-start gap-3">
+                                <img src="https://img.rocket.new/generatedImages/rocket_gen_img_10d875ff2-1766817002058.png" alt="Checkmark icon" class="w-5 h-5 mt-0.5 flex-shrink-0">
+                                <span class="text-body-md text-text-secondary">Advanced charting tools</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <img src="https://img.rocket.new/generatedImages/rocket_gen_img_10d875ff2-1766817002058.png" alt="Checkmark icon" class="w-5 h-5 mt-0.5 flex-shrink-0">
+                                <span class="text-body-md text-text-secondary">200+ cryptocurrencies</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <img src="https://img.rocket.new/generatedImages/rocket_gen_img_10d875ff2-1766817002058.png" alt="Checkmark icon" class="w-5 h-5 mt-0.5 flex-shrink-0">
+                                <span class="text-body-md text-text-secondary">Priority support</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <img src="https://img.rocket.new/generatedImages/rocket_gen_img_10d875ff2-1766817002058.png" alt="Checkmark icon" class="w-5 h-5 mt-0.5 flex-shrink-0">
+                                <span class="text-body-md text-text-secondary">API access</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <img src="https://img.rocket.new/generatedImages/rocket_gen_img_10d875ff2-1766817002058.png" alt="Checkmark icon" class="w-5 h-5 mt-0.5 flex-shrink-0">
+                                <span class="text-body-md text-text-secondary">Social trading features</span>
+                            </li>
+                        </ul>
+                        <a href="user_dashboard.html" class="btn-primary w-full text-body-md">Upgrade to Pro</a>
+                    </div>
+                </div>
+
+                <!-- Enterprise Plan -->
+                <div class="card-hover">
+                    <div class="space-y-6">
+                        <div>
+                            <h3 class="text-headline-md text-text-primary mb-2">Enterprise</h3>
+                            <p class="text-body-md text-text-secondary">For institutions</p>
+                        </div>
+                        <div>
+                            <div class="text-display-sm text-text-primary font-mono">Custom</div>
+                            <div class="text-body-sm text-text-tertiary">Volume-based pricing</div>
+                        </div>
+                        <ul class="space-y-3">
+                            <li class="flex items-start gap-3">
+                                <img src="https://img.rocket.new/generatedImages/rocket_gen_img_10d875ff2-1766817002058.png" alt="Checkmark icon" class="w-5 h-5 mt-0.5 flex-shrink-0">
+                                <span class="text-body-md text-text-secondary">Dedicated account manager</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <img src="https://img.rocket.new/generatedImages/rocket_gen_img_10d875ff2-1766817002058.png" alt="Checkmark icon" class="w-5 h-5 mt-0.5 flex-shrink-0">
+                                <span class="text-body-md text-text-secondary">Custom integrations</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <img src="https://img.rocket.new/generatedImages/rocket_gen_img_10d875ff2-1766817002058.png" alt="Checkmark icon" class="w-5 h-5 mt-0.5 flex-shrink-0">
+                                <span class="text-body-md text-text-secondary">White-label solutions</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <img src="https://img.rocket.new/generatedImages/rocket_gen_img_10d875ff2-1766817002058.png" alt="Checkmark icon" class="w-5 h-5 mt-0.5 flex-shrink-0">
+                                <span class="text-body-md text-text-secondary">24/7 phone support</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <img src="https://img.rocket.new/generatedImages/rocket_gen_img_10d875ff2-1766817002058.png" alt="Checkmark icon" class="w-5 h-5 mt-0.5 flex-shrink-0">
+                                <span class="text-body-md text-text-secondary">SLA guarantees</span>
+                            </li>
+                        </ul>
+                        <a href="user_dashboard.html" class="btn-secondary w-full text-body-md">Contact Sales</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-20">
+        <div class="container mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                <h2 class="text-display-sm text-text-primary">
+                    Trusted by
+                    <span class="text-gradient-primary">150,000+ Traders</span>
+                </h2>
+                <p class="text-body-lg text-text-secondary">
+                    See what our community has to say about their trading experience
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <!-- Testimonial 1 -->
+                <div class="card-hover">
+                    <div class="flex items-start gap-4 mb-4">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1a6cf0e2d-1763296515871.png" alt="Professional trader Sarah Chen profile photo" class="w-12 h-12 rounded-full object-cover" onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop'; this.onerror=null;">
+                        <div>
+                            <div class="text-body-md font-medium text-text-primary">Sarah Chen</div>
+                            <div class="text-body-sm text-text-tertiary">Professional Trader</div>
+                        </div>
+                    </div>
+                    <div class="flex gap-1 mb-3">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1ae445608-1764905966114.png" alt="5 star rating" class="w-5 h-5">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1ae445608-1764905966114.png" alt="5 star rating" class="w-5 h-5">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1ae445608-1764905966114.png" alt="5 star rating" class="w-5 h-5">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1ae445608-1764905966114.png" alt="5 star rating" class="w-5 h-5">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1ae445608-1764905966114.png" alt="5 star rating" class="w-5 h-5">
+                    </div>
+                    <p class="text-body-md text-text-secondary mb-4">
+                        "The advanced charting tools and execution speed are unmatched. I've increased my trading efficiency by 40% since switching to PrimeBlock."
+                    </p>
+                    <div class="flex items-center gap-2 text-body-sm text-success">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1f5e1da58-1767074237760.png" alt="Verified user badge" class="w-4 h-4">
+                        Verified Trader
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="card-hover">
+                    <div class="flex items-start gap-4 mb-4">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_15f8b8568-1763295382450.png" alt="Crypto investor Michael Rodriguez profile photo" class="w-12 h-12 rounded-full object-cover" onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop'; this.onerror=null;">
+                        <div>
+                            <div class="text-body-md font-medium text-text-primary">Michael Rodriguez</div>
+                            <div class="text-body-sm text-text-tertiary">Crypto Investor</div>
+                        </div>
+                    </div>
+                    <div class="flex gap-1 mb-3">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1ae445608-1764905966114.png" alt="5 star rating" class="w-5 h-5">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1ae445608-1764905966114.png" alt="5 star rating" class="w-5 h-5">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1ae445608-1764905966114.png" alt="5 star rating" class="w-5 h-5">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1ae445608-1764905966114.png" alt="5 star rating" class="w-5 h-5">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1ae445608-1764905966114.png" alt="5 star rating" class="w-5 h-5">
+                    </div>
+                    <p class="text-body-md text-text-secondary mb-4">
+                        "The staking rewards and portfolio management features make it easy to grow my crypto holdings passively. Security is top-notch."
+                    </p>
+                    <div class="flex items-center gap-2 text-body-sm text-success">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1f5e1da58-1767074237760.png" alt="Verified user badge" class="w-4 h-4">
+                        Verified Trader
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="card-hover">
+                    <div class="flex items-start gap-4 mb-4">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1658b37dd-1763299021458.png" alt="Trading beginner Emma Thompson profile photo" class="w-12 h-12 rounded-full object-cover" onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop'; this.onerror=null;">
+                        <div>
+                            <div class="text-body-md font-medium text-text-primary">Emma Thompson</div>
+                            <div class="text-body-sm text-text-tertiary">New Trader</div>
+                        </div>
+                    </div>
+                    <div class="flex gap-1 mb-3">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1ae445608-1764905966114.png" alt="5 star rating" class="w-5 h-5">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1ae445608-1764905966114.png" alt="5 star rating" class="w-5 h-5">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1ae445608-1764905966114.png" alt="5 star rating" class="w-5 h-5">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1ae445608-1764905966114.png" alt="5 star rating" class="w-5 h-5">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1ae445608-1764905966114.png" alt="5 star rating" class="w-5 h-5">
+                    </div>
+                    <p class="text-body-md text-text-secondary mb-4">
+                        "As a beginner, the social trading features helped me learn from experts. The educational resources are incredibly helpful."
+                    </p>
+                    <div class="flex items-center gap-2 text-body-sm text-success">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1f5e1da58-1767074237760.png" alt="Verified user badge" class="w-4 h-4">
+                        Verified Trader
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gradient-primary relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute top-0 left-0 w-96 h-96 bg-white rounded-full blur-3xl"></div>
+            <div class="absolute bottom-0 right-0 w-96 h-96 bg-white rounded-full blur-3xl"></div>
+        </div>
+        
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="max-w-4xl mx-auto text-center space-y-8">
+                <h2 class="text-display-md text-background">
+                    Ready to Start Trading?
+                </h2>
+                <p class="text-body-lg text-background/80 max-w-2xl mx-auto">
+                    Join 150,000+ traders who trust PrimeBlock Fxtd for secure, transparent, and profitable crypto trading
+                </p>
+                <div class="flex flex-wrap gap-4 justify-center">
+                    <a href="user_dashboard.html" class="btn bg-background text-primary hover:bg-background-light px-8 py-4 text-body-md">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_17700ca84-1765803691113.png" alt="Rocket icon" class="w-5 h-5 mr-2">
+                        Create Free Account
+                    </a>
+                    <a href="deposit.html" class="btn bg-transparent text-background border-2 border-background hover:bg-background/10 px-8 py-4 text-body-md">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1d007e1e9-1768495511577.png" alt="Wallet icon" class="w-5 h-5 mr-2">
+                        Make First Deposit
+                    </a>
+                </div>
+                <div class="flex flex-wrap gap-6 justify-center text-background/80 text-body-sm">
+                    <div class="flex items-center gap-2">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_10d875ff2-1766817002058.png" alt="Checkmark icon" class="w-5 h-5">
+                        No credit card required
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_10d875ff2-1766817002058.png" alt="Checkmark icon" class="w-5 h-5">
+                        Start with $100
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_10d875ff2-1766817002058.png" alt="Checkmark icon" class="w-5 h-5">
+                        24/7 support
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-surface border-t border-border py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-2 lg:grid-cols-5 gap-8 mb-8">
+                <!-- Brand -->
+                <div class="lg:col-span-2 space-y-4">
+                    <a href="landing_page.html" class="flex items-center gap-3 group">
+                        <svg class="w-10 h-10" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="40" height="40" rx="8" fill="url(#footer-logo-gradient)"/>
+                            <path d="M12 20L18 14L24 20L30 14" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M12 26L18 20L24 26L30 20" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <defs>
+                                <linearGradient id="footer-logo-gradient" x1="0" y1="0" x2="40" y2="40">
+                                    <stop offset="0%" stop-color="#00D4FF"/>
+                                    <stop offset="100%" stop-color="#0891B2"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                        <div class="flex flex-col">
+                            <span class="text-headline-sm text-gradient-primary">PrimeBlock</span>
+                            <span class="text-body-xs text-text-secondary -mt-1">Fxtd</span>
+                        </div>
+                    </a>
+                    <p class="text-body-md text-text-secondary max-w-sm">
+                        Your trusted partner for secure, transparent, and profitable cryptocurrency trading.
+                    </p>
+                    <div class="flex gap-4">
+                        <a href="javascript:void(0)" class="w-10 h-10 rounded-lg bg-surface-light hover:bg-primary/20 flex items-center justify-center transition-colors duration-base">
+                            <img src="https://img.rocket.new/generatedImages/rocket_gen_img_11caec31f-1764660939199.png" alt="Twitter social media icon" class="w-5 h-5">
+                        </a>
+                        <a href="javascript:void(0)" class="w-10 h-10 rounded-lg bg-surface-light hover:bg-primary/20 flex items-center justify-center transition-colors duration-base">
+                            <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1f2b15814-1764660937687.png" alt="LinkedIn social media icon" class="w-5 h-5">
+                        </a>
+                        <a href="javascript:void(0)" class="w-10 h-10 rounded-lg bg-surface-light hover:bg-primary/20 flex items-center justify-center transition-colors duration-base">
+                            <img src="https://img.rocket.new/generatedImages/rocket_gen_img_16dae17c2-1766941428411.png" alt="Telegram social media icon" class="w-5 h-5">
+                        </a>
+                        <a href="javascript:void(0)" class="w-10 h-10 rounded-lg bg-surface-light hover:bg-primary/20 flex items-center justify-center transition-colors duration-base">
+                            <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1d20205dd-1764693566894.png" alt="Discord social media icon" class="w-5 h-5">
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Platform -->
+                <div>
+                    <h4 class="text-headline-sm text-text-primary mb-4">Platform</h4>
+                    <ul class="space-y-3">
+                        <li><a href="trading_interface.html" class="text-body-md text-text-secondary hover:text-primary transition-colors duration-base">Trading</a></li>
+                        <li><a href="user_dashboard.html" class="text-body-md text-text-secondary hover:text-primary transition-colors duration-base">Staking</a></li>
+                        <li><a href="user_dashboard.html" class="text-body-md text-text-secondary hover:text-primary transition-colors duration-base">Social Trading</a></li>
+                        <li><a href="account_settings.html" class="text-body-md text-text-secondary hover:text-primary transition-colors duration-base">API</a></li>
+                    </ul>
+                </div>
+
+                <!-- Company -->
+                <div>
+                    <h4 class="text-headline-sm text-text-primary mb-4">Company</h4>
+                    <ul class="space-y-3">
+                        <li><a href="javascript:void(0)" class="text-body-md text-text-secondary hover:text-primary transition-colors duration-base">About Us</a></li>
+                        <li><a href="javascript:void(0)" class="text-body-md text-text-secondary hover:text-primary transition-colors duration-base">Careers</a></li>
+                        <li><a href="javascript:void(0)" class="text-body-md text-text-secondary hover:text-primary transition-colors duration-base">Press</a></li>
+                        <li><a href="javascript:void(0)" class="text-body-md text-text-secondary hover:text-primary transition-colors duration-base">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Legal -->
+                <div>
+                    <h4 class="text-headline-sm text-text-primary mb-4">Legal</h4>
+                    <ul class="space-y-3">
+                        <li><a href="javascript:void(0)" class="text-body-md text-text-secondary hover:text-primary transition-colors duration-base">Terms of Service</a></li>
+                        <li><a href="javascript:void(0)" class="text-body-md text-text-secondary hover:text-primary transition-colors duration-base">Privacy Policy</a></li>
+                        <li><a href="javascript:void(0)" class="text-body-md text-text-secondary hover:text-primary transition-colors duration-base">Risk Disclosure</a></li>
+                        <li><a href="javascript:void(0)" class="text-body-md text-text-secondary hover:text-primary transition-colors duration-base">Compliance</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Bottom Bar -->
+            <div class="pt-8 border-t border-border flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-body-sm text-text-tertiary">
+                    © 2026 PrimeBlock Fxtd. All Rights Reserved.
+                </p>
+                <div class="flex flex-wrap gap-6 text-body-sm text-text-tertiary">
+                    <span class="flex items-center gap-2">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1ad7afa60-1768224129033.png" alt="Security badge icon" class="w-4 h-4">
+                        SEC Regulated
+                    </span>
+                    <span class="flex items-center gap-2">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1f5e1da58-1767074237760.png" alt="Verified badge icon" class="w-4 h-4">
+                        SOC 2 Certified
+                    </span>
+                    <span class="flex items-center gap-2">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1f8685dd8-1767432574093.png" alt="Insurance badge icon" class="w-4 h-4">
+                        $100M Insured
+                    </span>
+                </div>
+            </div>
+        </div>
+    </footer>
+<script id="dhws-dataInjector" src="../public/dhws-data-injector.js"></script>
+</body>
+</html>

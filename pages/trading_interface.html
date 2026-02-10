@@ -1,0 +1,823 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="PrimeBlock Fxtd Trading Interface - Professional-grade cryptocurrency trading with advanced charting, real-time market depth, and institutional execution speed">
+    <title>Trading Interface - PrimeBlock Fxtd</title>
+    <link rel="stylesheet" href="../css/main.css">
+  
+  <script type="module" async src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Fprimeblock8547back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.12"></script>
+  <script type="module" defer src="https://static.rocket.new/rocket-shot.js?v=0.0.2"></script>
+  </head>
+<body class="bg-background text-text-primary overflow-hidden">
+    
+    <!-- Top Navigation Bar -->
+    <header class="fixed top-0 left-0 right-0 z-50 glass border-b border-border">
+        <nav class="px-6 py-3">
+            <div class="flex items-center justify-between">
+                <!-- Logo & Market Selector -->
+                <div class="flex items-center gap-6">
+                    <a href="landing_page.html" class="flex items-center gap-2 group">
+                        <svg class="w-8 h-8" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="40" height="40" rx="8" fill="url(#header-logo-gradient)"/>
+                            <path d="M12 20L18 14L24 20L30 14" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M12 26L18 20L24 26L30 20" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <defs>
+                                <linearGradient id="header-logo-gradient" x1="0" y1="0" x2="40" y2="40">
+                                    <stop offset="0%" stop-color="#00D4FF"/>
+                                    <stop offset="100%" stop-color="#0891B2"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                        <span class="text-headline-sm text-gradient-primary hidden sm:inline">PrimeBlock</span>
+                    </a>
+
+                    <!-- Market Pair Selector -->
+                    <div class="flex items-center gap-3 px-4 py-2 bg-surface rounded-lg cursor-pointer hover:bg-surface-light transition-colors duration-base" id="marketSelector">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_139f0e245-1764679873812.png" alt="Bitcoin cryptocurrency logo" class="w-6 h-6 rounded-full" onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop'; this.onerror=null;">
+                        <div class="hidden sm:block">
+                            <div class="text-body-md font-medium text-text-primary">BTC/USDT</div>
+                            <div class="text-body-xs text-text-tertiary">Bitcoin</div>
+                        </div>
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_121899370-1764634756035.png" alt="Dropdown arrow icon" class="w-4 h-4 ml-2">
+                    </div>
+
+                    <!-- Current Price Display -->
+                    <div class="hidden lg:flex items-center gap-4">
+                        <div>
+                            <div class="text-body-xs text-text-tertiary">Last Price</div>
+                            <div class="text-body-md font-mono text-success font-medium">$43,256.80</div>
+                        </div>
+                        <div>
+                            <div class="text-body-xs text-text-tertiary">24h Change</div>
+                            <div class="text-body-md font-mono text-success flex items-center gap-1">
+                                <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1eeccfb8c-1767125941785.png" alt="Price increase indicator" class="w-3 h-3">
+                                +2.45%
+                            </div>
+                        </div>
+                        <div>
+                            <div class="text-body-xs text-text-tertiary">24h High</div>
+                            <div class="text-body-md font-mono text-text-secondary">$43,890.12</div>
+                        </div>
+                        <div>
+                            <div class="text-body-xs text-text-tertiary">24h Low</div>
+                            <div class="text-body-md font-mono text-text-secondary">$42,105.45</div>
+                        </div>
+                        <div>
+                            <div class="text-body-xs text-text-tertiary">24h Volume</div>
+                            <div class="text-body-md font-mono text-text-secondary">28,456 BTC</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- User Actions -->
+                <div class="flex items-center gap-3">
+                    <!-- Notifications -->
+                    <button class="relative w-10 h-10 rounded-lg bg-surface hover:bg-surface-light flex items-center justify-center transition-colors duration-base">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_16a438811-1766990283880.png" alt="Notifications bell icon" class="w-5 h-5">
+                        <span class="absolute top-1 right-1 w-2 h-2 bg-error rounded-full"></span>
+                    </button>
+
+                    <!-- Settings -->
+                    <a href="account_settings.html" class="w-10 h-10 rounded-lg bg-surface hover:bg-surface-light flex items-center justify-center transition-colors duration-base">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1293e4bfe-1767102860924.png" alt="Settings gear icon" class="w-5 h-5">
+                    </a>
+
+                    <!-- User Profile -->
+                    <a href="user_dashboard.html" class="flex items-center gap-2 px-3 py-2 bg-surface rounded-lg hover:bg-surface-light transition-colors duration-base">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_16e7b66b9-1766496824802.png" alt="User profile avatar" class="w-7 h-7 rounded-full object-cover" onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop'; this.onerror=null;">
+                        <span class="text-body-sm text-text-primary hidden sm:inline">Sarah Chen</span>
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Trading Layout -->
+    <main class="pt-16 h-screen flex flex-col">
+        <div class="flex-1 flex overflow-hidden">
+            
+            <!-- Left Sidebar - Order Book & Recent Trades -->
+            <aside class="hidden xl:flex flex-col w-80 border-r border-border bg-surface">
+                <!-- Order Book -->
+                <div class="flex-1 flex flex-col overflow-hidden">
+                    <div class="px-4 py-3 border-b border-border flex items-center justify-between">
+                        <h3 class="text-body-md font-medium text-text-primary">Order Book</h3>
+                        <div class="flex gap-2">
+                            <button class="w-7 h-7 rounded bg-success/10 flex items-center justify-center">
+                                <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1c46221ad-1768681133460.png" alt="Buy orders filter icon" class="w-4 h-4">
+                            </button>
+                            <button class="w-7 h-7 rounded bg-error/10 flex items-center justify-center">
+                                <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1e4b3273f-1768681141747.png" alt="Sell orders filter icon" class="w-4 h-4">
+                            </button>
+                            <button class="w-7 h-7 rounded bg-surface-light flex items-center justify-center">
+                                <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1d9c8b449-1768681141477.png" alt="All orders filter icon" class="w-4 h-4">
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Order Book Headers -->
+                    <div class="px-4 py-2 grid grid-cols-3 gap-2 text-body-xs text-text-tertiary border-b border-border">
+                        <div class="text-left">Price (USDT)</div>
+                        <div class="text-right">Amount (BTC)</div>
+                        <div class="text-right">Total</div>
+                    </div>
+
+                    <!-- Sell Orders (Red) -->
+                    <div class="flex-1 overflow-y-auto scrollbar-custom">
+                        <div class="px-4 py-1 grid grid-cols-3 gap-2 text-body-xs hover:bg-error/5 cursor-pointer transition-colors duration-fast relative">
+                            <div class="absolute inset-0 bg-error/5" style="width: 45%;"></div>
+                            <div class="text-error font-mono relative z-10">43,268.50</div>
+                            <div class="text-text-secondary font-mono text-right relative z-10">0.1245</div>
+                            <div class="text-text-tertiary font-mono text-right relative z-10">5,387.03</div>
+                        </div>
+                        <div class="px-4 py-1 grid grid-cols-3 gap-2 text-body-xs hover:bg-error/5 cursor-pointer transition-colors duration-fast relative">
+                            <div class="absolute inset-0 bg-error/5" style="width: 62%;"></div>
+                            <div class="text-error font-mono relative z-10">43,269.20</div>
+                            <div class="text-text-secondary font-mono text-right relative z-10">0.3421</div>
+                            <div class="text-text-tertiary font-mono text-right relative z-10">14,802.47</div>
+                        </div>
+                        <div class="px-4 py-1 grid grid-cols-3 gap-2 text-body-xs hover:bg-error/5 cursor-pointer transition-colors duration-fast relative">
+                            <div class="absolute inset-0 bg-error/5" style="width: 38%;"></div>
+                            <div class="text-error font-mono relative z-10">43,270.00</div>
+                            <div class="text-text-secondary font-mono text-right relative z-10">0.0892</div>
+                            <div class="text-text-tertiary font-mono text-right relative z-10">3,859.68</div>
+                        </div>
+                        <div class="px-4 py-1 grid grid-cols-3 gap-2 text-body-xs hover:bg-error/5 cursor-pointer transition-colors duration-fast relative">
+                            <div class="absolute inset-0 bg-error/5" style="width: 71%;"></div>
+                            <div class="text-error font-mono relative z-10">43,271.50</div>
+                            <div class="text-text-secondary font-mono text-right relative z-10">0.5634</div>
+                            <div class="text-text-tertiary font-mono text-right relative z-10">24,378.92</div>
+                        </div>
+                        <div class="px-4 py-1 grid grid-cols-3 gap-2 text-body-xs hover:bg-error/5 cursor-pointer transition-colors duration-fast relative">
+                            <div class="absolute inset-0 bg-error/5" style="width: 54%;"></div>
+                            <div class="text-error font-mono relative z-10">43,272.80</div>
+                            <div class="text-text-secondary font-mono text-right relative z-10">0.2156</div>
+                            <div class="text-text-tertiary font-mono text-right relative z-10">9,329.42</div>
+                        </div>
+                        <div class="px-4 py-1 grid grid-cols-3 gap-2 text-body-xs hover:bg-error/5 cursor-pointer transition-colors duration-fast relative">
+                            <div class="absolute inset-0 bg-error/5" style="width: 82%;"></div>
+                            <div class="text-error font-mono relative z-10">43,274.20</div>
+                            <div class="text-text-secondary font-mono text-right relative z-10">0.8923</div>
+                            <div class="text-text-tertiary font-mono text-right relative z-10">38,612.75</div>
+                        </div>
+                        <div class="px-4 py-1 grid grid-cols-3 gap-2 text-body-xs hover:bg-error/5 cursor-pointer transition-colors duration-fast relative">
+                            <div class="absolute inset-0 bg-error/5" style="width: 29%;"></div>
+                            <div class="text-error font-mono relative z-10">43,275.50</div>
+                            <div class="text-text-secondary font-mono text-right relative z-10">0.0567</div>
+                            <div class="text-text-tertiary font-mono text-right relative z-10">2,453.72</div>
+                        </div>
+                        <div class="px-4 py-1 grid grid-cols-3 gap-2 text-body-xs hover:bg-error/5 cursor-pointer transition-colors duration-fast relative">
+                            <div class="absolute inset-0 bg-error/5" style="width: 67%;"></div>
+                            <div class="text-error font-mono relative z-10">43,276.90</div>
+                            <div class="text-text-secondary font-mono text-right relative z-10">0.4512</div>
+                            <div class="text-text-tertiary font-mono text-right relative z-10">19,526.18</div>
+                        </div>
+                    </div>
+
+                    <!-- Current Price Indicator -->
+                    <div class="px-4 py-3 bg-success/10 border-y border-success/20 flex items-center justify-between">
+                        <div class="text-headline-sm font-mono text-success">43,256.80</div>
+                        <div class="text-body-sm text-success flex items-center gap-1">
+                            <img src="https://img.rocket.new/generatedImages/rocket_gen_img_14bfc89a8-1766906266478.png" alt="Price movement indicator" class="w-3 h-3">
+                            $125.40
+                        </div>
+                    </div>
+
+                    <!-- Buy Orders (Green) -->
+                    <div class="flex-1 overflow-y-auto scrollbar-custom">
+                        <div class="px-4 py-1 grid grid-cols-3 gap-2 text-body-xs hover:bg-success/5 cursor-pointer transition-colors duration-fast relative">
+                            <div class="absolute inset-0 bg-success/5" style="width: 58%;"></div>
+                            <div class="text-success font-mono relative z-10">43,256.30</div>
+                            <div class="text-text-secondary font-mono text-right relative z-10">0.2834</div>
+                            <div class="text-text-tertiary font-mono text-right relative z-10">12,255.21</div>
+                        </div>
+                        <div class="px-4 py-1 grid grid-cols-3 gap-2 text-body-xs hover:bg-success/5 cursor-pointer transition-colors duration-fast relative">
+                            <div class="absolute inset-0 bg-success/5" style="width: 73%;"></div>
+                            <div class="text-success font-mono relative z-10">43,255.80</div>
+                            <div class="text-text-secondary font-mono text-right relative z-10">0.6123</div>
+                            <div class="text-text-tertiary font-mono text-right relative z-10">26,489.37</div>
+                        </div>
+                        <div class="px-4 py-1 grid grid-cols-3 gap-2 text-body-xs hover:bg-success/5 cursor-pointer transition-colors duration-fast relative">
+                            <div class="absolute inset-0 bg-success/5" style="width: 41%;"></div>
+                            <div class="text-success font-mono relative z-10">43,254.50</div>
+                            <div class="text-text-secondary font-mono text-right relative z-10">0.1456</div>
+                            <div class="text-text-tertiary font-mono text-right relative z-10">6,297.86</div>
+                        </div>
+                        <div class="px-4 py-1 grid grid-cols-3 gap-2 text-body-xs hover:bg-success/5 cursor-pointer transition-colors duration-fast relative">
+                            <div class="absolute inset-0 bg-success/5" style="width: 86%;"></div>
+                            <div class="text-success font-mono relative z-10">43,253.20</div>
+                            <div class="text-text-secondary font-mono text-right relative z-10">1.2345</div>
+                            <div class="text-text-tertiary font-mono text-right relative z-10">53,395.58</div>
+                        </div>
+                        <div class="px-4 py-1 grid grid-cols-3 gap-2 text-body-xs hover:bg-success/5 cursor-pointer transition-colors duration-fast relative">
+                            <div class="absolute inset-0 bg-success/5" style="width: 52%;"></div>
+                            <div class="text-success font-mono relative z-10">43,252.00</div>
+                            <div class="text-text-secondary font-mono text-right relative z-10">0.1987</div>
+                            <div class="text-text-tertiary font-mono text-right relative z-10">8,594.37</div>
+                        </div>
+                        <div class="px-4 py-1 grid grid-cols-3 gap-2 text-body-xs hover:bg-success/5 cursor-pointer transition-colors duration-fast relative">
+                            <div class="absolute inset-0 bg-success/5" style="width: 64%;"></div>
+                            <div class="text-success font-mono relative z-10">43,250.80</div>
+                            <div class="text-text-secondary font-mono text-right relative z-10">0.3678</div>
+                            <div class="text-text-tertiary font-mono text-right relative z-10">15,907.54</div>
+                        </div>
+                        <div class="px-4 py-1 grid grid-cols-3 gap-2 text-body-xs hover:bg-success/5 cursor-pointer transition-colors duration-fast relative">
+                            <div class="absolute inset-0 bg-success/5" style="width: 35%;"></div>
+                            <div class="text-success font-mono relative z-10">43,249.50</div>
+                            <div class="text-text-secondary font-mono text-right relative z-10">0.0923</div>
+                            <div class="text-text-tertiary font-mono text-right relative z-10">3,991.83</div>
+                        </div>
+                        <div class="px-4 py-1 grid grid-cols-3 gap-2 text-body-xs hover:bg-success/5 cursor-pointer transition-colors duration-fast relative">
+                            <div class="absolute inset-0 bg-success/5" style="width: 78%;"></div>
+                            <div class="text-success font-mono relative z-10">43,248.20</div>
+                            <div class="text-text-secondary font-mono text-right relative z-10">0.7834</div>
+                            <div class="text-text-tertiary font-mono text-right relative z-10">33,879.45</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recent Trades -->
+                <div class="h-64 border-t border-border flex flex-col">
+                    <div class="px-4 py-3 border-b border-border">
+                        <h3 class="text-body-md font-medium text-text-primary">Recent Trades</h3>
+                    </div>
+                    <div class="px-4 py-2 grid grid-cols-3 gap-2 text-body-xs text-text-tertiary border-b border-border">
+                        <div class="text-left">Price (USDT)</div>
+                        <div class="text-right">Amount (BTC)</div>
+                        <div class="text-right">Time</div>
+                    </div>
+                    <div class="flex-1 overflow-y-auto scrollbar-custom">
+                        <div class="px-4 py-1 grid grid-cols-3 gap-2 text-body-xs hover:bg-surface-light cursor-pointer transition-colors duration-fast">
+                            <div class="text-success font-mono">43,256.80</div>
+                            <div class="text-text-secondary font-mono text-right">0.0234</div>
+                            <div class="text-text-tertiary text-right">20:12:54</div>
+                        </div>
+                        <div class="px-4 py-1 grid grid-cols-3 gap-2 text-body-xs hover:bg-surface-light cursor-pointer transition-colors duration-fast">
+                            <div class="text-error font-mono">43,255.20</div>
+                            <div class="text-text-secondary font-mono text-right">0.1567</div>
+                            <div class="text-text-tertiary text-right">20:12:52</div>
+                        </div>
+                        <div class="px-4 py-1 grid grid-cols-3 gap-2 text-body-xs hover:bg-surface-light cursor-pointer transition-colors duration-fast">
+                            <div class="text-success font-mono">43,256.50</div>
+                            <div class="text-text-secondary font-mono text-right">0.0892</div>
+                            <div class="text-text-tertiary text-right">20:12:49</div>
+                        </div>
+                        <div class="px-4 py-1 grid grid-cols-3 gap-2 text-body-xs hover:bg-surface-light cursor-pointer transition-colors duration-fast">
+                            <div class="text-success font-mono">43,257.10</div>
+                            <div class="text-text-secondary font-mono text-right">0.3421</div>
+                            <div class="text-text-tertiary text-right">20:12:47</div>
+                        </div>
+                        <div class="px-4 py-1 grid grid-cols-3 gap-2 text-body-xs hover:bg-surface-light cursor-pointer transition-colors duration-fast">
+                            <div class="text-error font-mono">43,254.80</div>
+                            <div class="text-text-secondary font-mono text-right">0.0456</div>
+                            <div class="text-text-tertiary text-right">20:12:45</div>
+                        </div>
+                        <div class="px-4 py-1 grid grid-cols-3 gap-2 text-body-xs hover:bg-surface-light cursor-pointer transition-colors duration-fast">
+                            <div class="text-success font-mono">43,256.30</div>
+                            <div class="text-text-secondary font-mono text-right">0.2134</div>
+                            <div class="text-text-tertiary text-right">20:12:43</div>
+                        </div>
+                        <div class="px-4 py-1 grid grid-cols-3 gap-2 text-body-xs hover:bg-surface-light cursor-pointer transition-colors duration-fast">
+                            <div class="text-error font-mono">43,253.90</div>
+                            <div class="text-text-secondary font-mono text-right">0.5678</div>
+                            <div class="text-text-tertiary text-right">20:12:41</div>
+                        </div>
+                        <div class="px-4 py-1 grid grid-cols-3 gap-2 text-body-xs hover:bg-surface-light cursor-pointer transition-colors duration-fast">
+                            <div class="text-success font-mono">43,255.60</div>
+                            <div class="text-text-secondary font-mono text-right">0.1289</div>
+                            <div class="text-text-tertiary text-right">20:12:38</div>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- Center - Chart & Trading Panel -->
+            <div class="flex-1 flex flex-col overflow-hidden">
+                <!-- Chart Area -->
+                <div class="flex-1 bg-background relative">
+                    <!-- Chart Toolbar -->
+                    <div class="absolute top-0 left-0 right-0 z-10 px-4 py-3 flex items-center justify-between bg-surface/80 backdrop-blur-xl border-b border-border">
+                        <div class="flex items-center gap-2">
+                            <!-- Timeframe Selector -->
+                            <div class="flex gap-1 bg-background rounded-lg p-1">
+                                <button class="px-3 py-1 text-body-xs text-text-tertiary hover:text-text-primary rounded transition-colors duration-fast">1m</button>
+                                <button class="px-3 py-1 text-body-xs text-text-tertiary hover:text-text-primary rounded transition-colors duration-fast">5m</button>
+                                <button class="px-3 py-1 text-body-xs text-text-primary bg-primary/10 rounded">15m</button>
+                                <button class="px-3 py-1 text-body-xs text-text-tertiary hover:text-text-primary rounded transition-colors duration-fast">1h</button>
+                                <button class="px-3 py-1 text-body-xs text-text-tertiary hover:text-text-primary rounded transition-colors duration-fast">4h</button>
+                                <button class="px-3 py-1 text-body-xs text-text-tertiary hover:text-text-primary rounded transition-colors duration-fast">1D</button>
+                                <button class="px-3 py-1 text-body-xs text-text-tertiary hover:text-text-primary rounded transition-colors duration-fast">1W</button>
+                            </div>
+
+                            <!-- Chart Type -->
+                            <div class="flex gap-1 bg-background rounded-lg p-1 ml-2">
+                                <button class="w-8 h-8 flex items-center justify-center rounded hover:bg-surface-light transition-colors duration-fast" title="Candlestick Chart">
+                                    <img src="https://img.rocket.new/generatedImages/rocket_gen_img_101d31001-1766607147268.png" alt="Candlestick chart icon" class="w-5 h-5">
+                                </button>
+                                <button class="w-8 h-8 flex items-center justify-center rounded hover:bg-surface-light transition-colors duration-fast" title="Line Chart">
+                                    <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1fc9404eb-1767016302792.png" alt="Line chart icon" class="w-5 h-5">
+                                </button>
+                                <button class="w-8 h-8 flex items-center justify-center rounded hover:bg-surface-light transition-colors duration-fast" title="Area Chart">
+                                    <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1e00ec465-1767353528249.png" alt="Area chart icon" class="w-5 h-5">
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Chart Tools -->
+                        <div class="flex items-center gap-2">
+                            <button class="w-8 h-8 flex items-center justify-center rounded-lg hover:bg-surface-light transition-colors duration-fast" title="Indicators">
+                                <img src="https://img.rocket.new/generatedImages/rocket_gen_img_14058166f-1768041867160.png" alt="Technical indicators icon" class="w-5 h-5">
+                            </button>
+                            <button class="w-8 h-8 flex items-center justify-center rounded-lg hover:bg-surface-light transition-colors duration-fast" title="Drawing Tools">
+                                <img src="https://img.rocket.new/generatedImages/rocket_gen_img_116486ad0-1767549184573.png" alt="Drawing tools icon" class="w-5 h-5">
+                            </button>
+                            <button class="w-8 h-8 flex items-center justify-center rounded-lg hover:bg-surface-light transition-colors duration-fast" title="Settings">
+                                <img src="https://img.rocket.new/generatedImages/rocket_gen_img_164771dd9-1768681134236.png" alt="Chart settings icon" class="w-5 h-5">
+                            </button>
+                            <button class="w-8 h-8 flex items-center justify-center rounded-lg hover:bg-surface-light transition-colors duration-fast" title="Fullscreen">
+                                <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1f439038e-1766587285863.png" alt="Fullscreen icon" class="w-5 h-5">
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- TradingView Chart Placeholder -->
+                    <div class="w-full h-full flex items-center justify-center" id="tradingview-chart">
+                        <!-- Simulated Chart with SVG -->
+                        <svg class="w-full h-full" viewBox="0 0 1200 600" preserveAspectRatio="none">
+                            <!-- Grid Lines -->
+                            <defs>
+                                <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+                                    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(148, 163, 184, 0.05)" stroke-width="1"/>
+                                </pattern>
+                            </defs>
+                            <rect width="1200" height="600" fill="url(#grid)"/>
+                            
+                            <!-- Price Line -->
+                            <path d="M 0 400 Q 150 380 300 350 T 600 320 T 900 280 T 1200 250" 
+                                  fill="none" 
+                                  stroke="url(#price-gradient)" 
+                                  stroke-width="2"/>
+                            
+                            <!-- Area Fill -->
+                            <path d="M 0 400 Q 150 380 300 350 T 600 320 T 900 280 T 1200 250 L 1200 600 L 0 600 Z" 
+                                  fill="url(#area-gradient)" 
+                                  opacity="0.2"/>
+                            
+                            <!-- Gradients -->
+                            <defs>
+                                <linearGradient id="price-gradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                                    <stop offset="0%" stop-color="#22C55E"/>
+                                    <stop offset="100%" stop-color="#00D4FF"/>
+                                </linearGradient>
+                                <linearGradient id="area-gradient" x1="0%" y1="0%" x2="0%" y2="100%">
+                                    <stop offset="0%" stop-color="#00D4FF" stop-opacity="0.3"/>
+                                    <stop offset="100%" stop-color="#00D4FF" stop-opacity="0"/>
+                                </linearGradient>
+                            </defs>
+                            
+                            <!-- Current Price Indicator -->
+                            <circle cx="1200" cy="250" r="4" fill="#00D4FF"/>
+                            <line x1="0" y1="250" x2="1200" y2="250" stroke="#00D4FF" stroke-width="1" stroke-dasharray="5,5" opacity="0.3"/>
+                        </svg>
+
+                        <!-- Chart Loading Overlay -->
+                        <div class="absolute inset-0 flex items-center justify-center bg-background/50 backdrop-blur-sm" id="chartLoading">
+                            <div class="text-center space-y-3">
+                                <div class="w-12 h-12 border-4 border-primary/20 border-t-primary rounded-full animate-spin mx-auto"></div>
+                                <p class="text-body-sm text-text-secondary">Loading TradingView Chart...</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Order Entry Panel -->
+                <div class="h-80 border-t border-border bg-surface">
+                    <div class="h-full flex">
+                        <!-- Buy Panel -->
+                        <div class="flex-1 border-r border-border p-4 space-y-4">
+                            <div class="flex items-center justify-between mb-2">
+                                <h3 class="text-body-md font-medium text-success">Buy BTC</h3>
+                                <div class="flex gap-2">
+                                    <button class="px-3 py-1 text-body-xs bg-success/10 text-success rounded">Limit</button>
+                                    <button class="px-3 py-1 text-body-xs text-text-tertiary hover:text-text-primary rounded transition-colors duration-fast">Market</button>
+                                    <button class="px-3 py-1 text-body-xs text-text-tertiary hover:text-text-primary rounded transition-colors duration-fast">Stop</button>
+                                </div>
+                            </div>
+
+                            <!-- Available Balance -->
+                            <div class="flex items-center justify-between text-body-sm">
+                                <span class="text-text-tertiary">Available</span>
+                                <span class="text-text-primary font-mono">12,450.00 USDT</span>
+                            </div>
+
+                            <!-- Price Input -->
+                            <div class="space-y-2">
+                                <label class="text-body-xs text-text-tertiary">Price</label>
+                                <div class="relative">
+                                    <input type="text" value="43,256.80" class="input font-mono pr-16" placeholder="0.00">
+                                    <span class="absolute right-4 top-1/2 -translate-y-1/2 text-body-sm text-text-tertiary">USDT</span>
+                                </div>
+                            </div>
+
+                            <!-- Amount Input -->
+                            <div class="space-y-2">
+                                <label class="text-body-xs text-text-tertiary">Amount</label>
+                                <div class="relative">
+                                    <input type="text" class="input font-mono pr-16" placeholder="0.00">
+                                    <span class="absolute right-4 top-1/2 -translate-y-1/2 text-body-sm text-text-tertiary">BTC</span>
+                                </div>
+                            </div>
+
+                            <!-- Percentage Slider -->
+                            <div class="flex gap-2">
+                                <button class="flex-1 py-2 text-body-xs bg-surface-light hover:bg-success/10 hover:text-success rounded transition-colors duration-fast">25%</button>
+                                <button class="flex-1 py-2 text-body-xs bg-surface-light hover:bg-success/10 hover:text-success rounded transition-colors duration-fast">50%</button>
+                                <button class="flex-1 py-2 text-body-xs bg-surface-light hover:bg-success/10 hover:text-success rounded transition-colors duration-fast">75%</button>
+                                <button class="flex-1 py-2 text-body-xs bg-surface-light hover:bg-success/10 hover:text-success rounded transition-colors duration-fast">100%</button>
+                            </div>
+
+                            <!-- Total -->
+                            <div class="flex items-center justify-between text-body-sm">
+                                <span class="text-text-tertiary">Total</span>
+                                <span class="text-text-primary font-mono">0.00 USDT</span>
+                            </div>
+
+                            <!-- Buy Button -->
+                            <button class="btn-success w-full py-3">
+                                <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1a8692255-1768681142949.png" alt="Buy order icon" class="w-5 h-5 mr-2">
+                                Buy BTC
+                            </button>
+                        </div>
+
+                        <!-- Sell Panel -->
+                        <div class="flex-1 p-4 space-y-4">
+                            <div class="flex items-center justify-between mb-2">
+                                <h3 class="text-body-md font-medium text-error">Sell BTC</h3>
+                                <div class="flex gap-2">
+                                    <button class="px-3 py-1 text-body-xs bg-error/10 text-error rounded">Limit</button>
+                                    <button class="px-3 py-1 text-body-xs text-text-tertiary hover:text-text-primary rounded transition-colors duration-fast">Market</button>
+                                    <button class="px-3 py-1 text-body-xs text-text-tertiary hover:text-text-primary rounded transition-colors duration-fast">Stop</button>
+                                </div>
+                            </div>
+
+                            <!-- Available Balance -->
+                            <div class="flex items-center justify-between text-body-sm">
+                                <span class="text-text-tertiary">Available</span>
+                                <span class="text-text-primary font-mono">0.3456 BTC</span>
+                            </div>
+
+                            <!-- Price Input -->
+                            <div class="space-y-2">
+                                <label class="text-body-xs text-text-tertiary">Price</label>
+                                <div class="relative">
+                                    <input type="text" value="43,256.80" class="input font-mono pr-16" placeholder="0.00">
+                                    <span class="absolute right-4 top-1/2 -translate-y-1/2 text-body-sm text-text-tertiary">USDT</span>
+                                </div>
+                            </div>
+
+                            <!-- Amount Input -->
+                            <div class="space-y-2">
+                                <label class="text-body-xs text-text-tertiary">Amount</label>
+                                <div class="relative">
+                                    <input type="text" class="input font-mono pr-16" placeholder="0.00">
+                                    <span class="absolute right-4 top-1/2 -translate-y-1/2 text-body-sm text-text-tertiary">BTC</span>
+                                </div>
+                            </div>
+
+                            <!-- Percentage Slider -->
+                            <div class="flex gap-2">
+                                <button class="flex-1 py-2 text-body-xs bg-surface-light hover:bg-error/10 hover:text-error rounded transition-colors duration-fast">25%</button>
+                                <button class="flex-1 py-2 text-body-xs bg-surface-light hover:bg-error/10 hover:text-error rounded transition-colors duration-fast">50%</button>
+                                <button class="flex-1 py-2 text-body-xs bg-surface-light hover:bg-error/10 hover:text-error rounded transition-colors duration-fast">75%</button>
+                                <button class="flex-1 py-2 text-body-xs bg-surface-light hover:bg-error/10 hover:text-error rounded transition-colors duration-fast">100%</button>
+                            </div>
+
+                            <!-- Total -->
+                            <div class="flex items-center justify-between text-body-sm">
+                                <span class="text-text-tertiary">Total</span>
+                                <span class="text-text-primary font-mono">0.00 USDT</span>
+                            </div>
+
+                            <!-- Sell Button -->
+                            <button class="btn bg-error text-background hover:bg-error-600 w-full py-3">
+                                <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1df1ae06b-1768681133447.png" alt="Sell order icon" class="w-5 h-5 mr-2">
+                                Sell BTC
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Sidebar - Open Orders & Positions -->
+            <aside class="hidden lg:flex flex-col w-96 border-l border-border bg-surface">
+                <!-- Account Summary -->
+                <div class="p-4 border-b border-border space-y-3">
+                    <div class="flex items-center justify-between">
+                        <span class="text-body-sm text-text-tertiary">Portfolio Value</span>
+                        <span class="text-headline-sm font-mono text-text-primary">$127,845.32</span>
+                    </div>
+                    <div class="grid grid-cols-2 gap-3">
+                        <div class="bg-background rounded-lg p-3">
+                            <div class="text-body-xs text-text-tertiary mb-1">24h P&L</div>
+                            <div class="text-body-md font-mono text-success flex items-center gap-1">
+                                <img src="https://img.rocket.new/generatedImages/rocket_gen_img_15955c884-1766060162942.png" alt="Profit indicator" class="w-3 h-3">
+                                +$2,456.78
+                            </div>
+                        </div>
+                        <div class="bg-background rounded-lg p-3">
+                            <div class="text-body-xs text-text-tertiary mb-1">Win Rate</div>
+                            <div class="text-body-md font-mono text-primary">68.5%</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tabs -->
+                <div class="flex border-b border-border">
+                    <button class="flex-1 px-4 py-3 text-body-sm text-primary border-b-2 border-primary font-medium">
+                        Open Orders (3)
+                    </button>
+                    <button class="flex-1 px-4 py-3 text-body-sm text-text-tertiary hover:text-text-primary transition-colors duration-fast">
+                        Positions (2)
+                    </button>
+                    <button class="flex-1 px-4 py-3 text-body-sm text-text-tertiary hover:text-text-primary transition-colors duration-fast">
+                        History
+                    </button>
+                </div>
+
+                <!-- Open Orders List -->
+                <div class="flex-1 overflow-y-auto scrollbar-custom">
+                    <!-- Order 1 -->
+                    <div class="p-4 border-b border-border hover:bg-surface-light transition-colors duration-fast">
+                        <div class="flex items-start justify-between mb-2">
+                            <div class="flex items-center gap-2">
+                                <span class="badge-success text-body-xs">Buy Limit</span>
+                                <span class="text-body-sm font-medium text-text-primary">BTC/USDT</span>
+                            </div>
+                            <button class="text-body-xs text-error hover:text-error-600 transition-colors duration-fast">Cancel</button>
+                        </div>
+                        <div class="space-y-1 text-body-xs">
+                            <div class="flex justify-between">
+                                <span class="text-text-tertiary">Price</span>
+                                <span class="text-text-primary font-mono">43,200.00 USDT</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-text-tertiary">Amount</span>
+                                <span class="text-text-primary font-mono">0.1500 BTC</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-text-tertiary">Filled</span>
+                                <span class="text-text-secondary font-mono">0.0000 (0%)</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-text-tertiary">Total</span>
+                                <span class="text-text-primary font-mono">6,480.00 USDT</span>
+                            </div>
+                        </div>
+                        <div class="mt-2 text-body-xs text-text-tertiary">Created: Jan 17, 2026 20:05</div>
+                    </div>
+
+                    <!-- Order 2 -->
+                    <div class="p-4 border-b border-border hover:bg-surface-light transition-colors duration-fast">
+                        <div class="flex items-start justify-between mb-2">
+                            <div class="flex items-center gap-2">
+                                <span class="badge-error text-body-xs">Sell Limit</span>
+                                <span class="text-body-sm font-medium text-text-primary">ETH/USDT</span>
+                            </div>
+                            <button class="text-body-xs text-error hover:text-error-600 transition-colors duration-fast">Cancel</button>
+                        </div>
+                        <div class="space-y-1 text-body-xs">
+                            <div class="flex justify-between">
+                                <span class="text-text-tertiary">Price</span>
+                                <span class="text-text-primary font-mono">2,300.00 USDT</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-text-tertiary">Amount</span>
+                                <span class="text-text-primary font-mono">2.5000 ETH</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-text-tertiary">Filled</span>
+                                <span class="text-text-secondary font-mono">0.8500 (34%)</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-text-tertiary">Total</span>
+                                <span class="text-text-primary font-mono">5,750.00 USDT</span>
+                            </div>
+                        </div>
+                        <div class="mt-2 text-body-xs text-text-tertiary">Created: Jan 17, 2026 19:42</div>
+                    </div>
+
+                    <!-- Order 3 -->
+                    <div class="p-4 border-b border-border hover:bg-surface-light transition-colors duration-fast">
+                        <div class="flex items-start justify-between mb-2">
+                            <div class="flex items-center gap-2">
+                                <span class="badge-success text-body-xs">Buy Stop</span>
+                                <span class="text-body-sm font-medium text-text-primary">SOL/USDT</span>
+                            </div>
+                            <button class="text-body-xs text-error hover:text-error-600 transition-colors duration-fast">Cancel</button>
+                        </div>
+                        <div class="space-y-1 text-body-xs">
+                            <div class="flex justify-between">
+                                <span class="text-text-tertiary">Stop Price</span>
+                                <span class="text-text-primary font-mono">100.00 USDT</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-text-tertiary">Amount</span>
+                                <span class="text-text-primary font-mono">50.0000 SOL</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-text-tertiary">Filled</span>
+                                <span class="text-text-secondary font-mono">0.0000 (0%)</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-text-tertiary">Total</span>
+                                <span class="text-text-primary font-mono">5,000.00 USDT</span>
+                            </div>
+                        </div>
+                        <div class="mt-2 text-body-xs text-text-tertiary">Created: Jan 17, 2026 18:23</div>
+                    </div>
+                </div>
+
+                <!-- Quick Actions -->
+                <div class="p-4 border-t border-border space-y-2">
+                    <button class="btn-secondary w-full text-body-sm">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1a7242f47-1766297545744.png" alt="Cancel all orders icon" class="w-4 h-4 mr-2">
+                        Cancel All Orders
+                    </button>
+                    <a href="user_dashboard.html" class="btn-outline w-full text-body-sm">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_12cc8521d-1765415999525.png" alt="Dashboard icon" class="w-4 h-4 mr-2">
+                        View Full Portfolio
+                    </a>
+                </div>
+            </aside>
+        </div>
+
+        <!-- Bottom Panel - Order History & Trade Log -->
+        <div class="hidden md:block h-48 border-t border-border bg-surface">
+            <div class="h-full flex flex-col">
+                <!-- Tabs -->
+                <div class="flex border-b border-border px-4">
+                    <button class="px-4 py-3 text-body-sm text-primary border-b-2 border-primary font-medium">
+                        Order History
+                    </button>
+                    <button class="px-4 py-3 text-body-sm text-text-tertiary hover:text-text-primary transition-colors duration-fast">
+                        Trade History
+                    </button>
+                    <button class="px-4 py-3 text-body-sm text-text-tertiary hover:text-text-primary transition-colors duration-fast">
+                        Funds
+                    </button>
+                </div>
+
+                <!-- Order History Table -->
+                <div class="flex-1 overflow-auto scrollbar-custom">
+                    <table class="w-full">
+                        <thead class="bg-background sticky top-0">
+                            <tr class="text-body-xs text-text-tertiary">
+                                <th class="px-4 py-2 text-left font-medium">Date</th>
+                                <th class="px-4 py-2 text-left font-medium">Pair</th>
+                                <th class="px-4 py-2 text-left font-medium">Type</th>
+                                <th class="px-4 py-2 text-left font-medium">Side</th>
+                                <th class="px-4 py-2 text-right font-medium">Price</th>
+                                <th class="px-4 py-2 text-right font-medium">Amount</th>
+                                <th class="px-4 py-2 text-right font-medium">Filled</th>
+                                <th class="px-4 py-2 text-right font-medium">Total</th>
+                                <th class="px-4 py-2 text-center font-medium">Status</th>
+                            </tr>
+                        </thead>
+                        <tbody class="text-body-sm">
+                            <tr class="border-b border-border hover:bg-surface-light transition-colors duration-fast">
+                                <td class="px-4 py-3 text-text-tertiary">2026-01-17 20:08</td>
+                                <td class="px-4 py-3 text-text-primary">BTC/USDT</td>
+                                <td class="px-4 py-3 text-text-secondary">Limit</td>
+                                <td class="px-4 py-3 text-success">Buy</td>
+                                <td class="px-4 py-3 text-right font-mono text-text-primary">43,245.50</td>
+                                <td class="px-4 py-3 text-right font-mono text-text-secondary">0.0500</td>
+                                <td class="px-4 py-3 text-right font-mono text-text-secondary">0.0500 (100%)</td>
+                                <td class="px-4 py-3 text-right font-mono text-text-primary">2,162.28</td>
+                                <td class="px-4 py-3 text-center">
+                                    <span class="badge-success text-body-xs">Filled</span>
+                                </td>
+                            </tr>
+                            <tr class="border-b border-border hover:bg-surface-light transition-colors duration-fast">
+                                <td class="px-4 py-3 text-text-tertiary">2026-01-17 19:54</td>
+                                <td class="px-4 py-3 text-text-primary">ETH/USDT</td>
+                                <td class="px-4 py-3 text-text-secondary">Market</td>
+                                <td class="px-4 py-3 text-error">Sell</td>
+                                <td class="px-4 py-3 text-right font-mono text-text-primary">2,287.45</td>
+                                <td class="px-4 py-3 text-right font-mono text-text-secondary">1.2000</td>
+                                <td class="px-4 py-3 text-right font-mono text-text-secondary">1.2000 (100%)</td>
+                                <td class="px-4 py-3 text-right font-mono text-text-primary">2,744.94</td>
+                                <td class="px-4 py-3 text-center">
+                                    <span class="badge-success text-body-xs">Filled</span>
+                                </td>
+                            </tr>
+                            <tr class="border-b border-border hover:bg-surface-light transition-colors duration-fast">
+                                <td class="px-4 py-3 text-text-tertiary">2026-01-17 19:32</td>
+                                <td class="px-4 py-3 text-text-primary">SOL/USDT</td>
+                                <td class="px-4 py-3 text-text-secondary">Limit</td>
+                                <td class="px-4 py-3 text-success">Buy</td>
+                                <td class="px-4 py-3 text-right font-mono text-text-primary">98.50</td>
+                                <td class="px-4 py-3 text-right font-mono text-text-secondary">25.0000</td>
+                                <td class="px-4 py-3 text-right font-mono text-text-secondary">12.5000 (50%)</td>
+                                <td class="px-4 py-3 text-right font-mono text-text-primary">1,231.25</td>
+                                <td class="px-4 py-3 text-center">
+                                    <span class="badge-warning text-body-xs">Partial</span>
+                                </td>
+                            </tr>
+                            <tr class="border-b border-border hover:bg-surface-light transition-colors duration-fast">
+                                <td class="px-4 py-3 text-text-tertiary">2026-01-17 18:45</td>
+                                <td class="px-4 py-3 text-text-primary">BTC/USDT</td>
+                                <td class="px-4 py-3 text-text-secondary">Stop</td>
+                                <td class="px-4 py-3 text-error">Sell</td>
+                                <td class="px-4 py-3 text-right font-mono text-text-primary">42,800.00</td>
+                                <td class="px-4 py-3 text-right font-mono text-text-secondary">0.1000</td>
+                                <td class="px-4 py-3 text-right font-mono text-text-secondary">0.0000 (0%)</td>
+                                <td class="px-4 py-3 text-right font-mono text-text-primary">4,280.00</td>
+                                <td class="px-4 py-3 text-center">
+                                    <span class="badge-error text-body-xs">Cancelled</span>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Mobile Bottom Navigation -->
+    <nav class="fixed bottom-0 left-0 right-0 z-50 lg:hidden glass border-t border-border">
+        <div class="flex items-center justify-around py-3">
+            <a href="user_dashboard.html" class="flex flex-col items-center gap-1 text-text-tertiary hover:text-primary transition-colors duration-fast">
+                <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1bad7e7d5-1768236897001.png" alt="Dashboard navigation icon" class="w-6 h-6">
+                <span class="text-body-xs">Dashboard</span>
+            </a>
+            <a href="trading_interface.html" class="flex flex-col items-center gap-1 text-primary">
+                <img src="https://img.rocket.new/generatedImages/rocket_gen_img_17b9a80ad-1766846720017.png" alt="Trading navigation icon" class="w-6 h-6">
+                <span class="text-body-xs">Trade</span>
+            </a>
+            <a href="deposit.html" class="flex flex-col items-center gap-1 text-text-tertiary hover:text-primary transition-colors duration-fast">
+                <img src="https://img.rocket.new/generatedImages/rocket_gen_img_14086f8f7-1767733458108.png" alt="Deposit navigation icon" class="w-6 h-6">
+                <span class="text-body-xs">Deposit</span>
+            </a>
+            <a href="account_settings.html" class="flex flex-col items-center gap-1 text-text-tertiary hover:text-primary transition-colors duration-fast">
+                <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1d4eed7e9-1767542534674.png" alt="Settings navigation icon" class="w-6 h-6">
+                <span class="text-body-xs">Settings</span>
+            </a>
+        </div>
+    </nav>
+
+    <!-- Price Alert Modal (Hidden by default) -->
+    <div id="priceAlertModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-background/80 backdrop-blur-sm">
+        <div class="card-elevated max-w-md w-full mx-4 space-y-4">
+            <div class="flex items-center justify-between">
+                <h3 class="text-headline-sm text-text-primary">Set Price Alert</h3>
+                <button class="w-8 h-8 rounded-lg hover:bg-surface-light flex items-center justify-center transition-colors duration-fast" onclick="document.getElementById('priceAlertModal').classList.add('hidden')">
+                    <img src="https://img.rocket.new/generatedImages/rocket_gen_img_16b05dca4-1765225109359.png" alt="Close modal icon" class="w-5 h-5">
+                </button>
+            </div>
+            <div class="space-y-4">
+                <div class="space-y-2">
+                    <label class="text-body-sm text-text-secondary">Alert Price</label>
+                    <input type="text" class="input font-mono" placeholder="43,500.00">
+                </div>
+                <div class="space-y-2">
+                    <label class="text-body-sm text-text-secondary">Condition</label>
+                    <select class="input">
+                        <option>Price goes above</option>
+                        <option>Price goes below</option>
+                    </select>
+                </div>
+                <div class="flex gap-3">
+                    <button class="btn-secondary flex-1" onclick="document.getElementById('priceAlertModal').classList.add('hidden')">Cancel</button>
+                    <button class="btn-primary flex-1">Create Alert</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Simulate chart loading
+        setTimeout(() => {
+            const chartLoading = document.getElementById('chartLoading');
+            if (chartLoading) {
+                chartLoading.style.display = 'none';
+            }
+        }, 1500);
+
+        // Real-time price updates simulation
+        setInterval(() => {
+            const priceElements = document.querySelectorAll('.text-success.font-mono, .text-error.font-mono');
+            priceElements.forEach(el => {
+                if (el.textContent.includes('$')) {
+                    const currentPrice = parseFloat(el.textContent.replace(/[$,]/g, ''));
+                    const change = (Math.random() - 0.5) * 10;
+                    const newPrice = (currentPrice + change).toFixed(2);
+                    el.textContent = '$' + newPrice.replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+                }
+            });
+        }, 3000);
+    </script>
+<script id="dhws-dataInjector" src="../public/dhws-data-injector.js"></script>
+</body>
+</html>

@@ -1,0 +1,1005 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="PrimeBlock Fxtd Account Settings - Manage your security preferences, notifications, API keys, and account preferences with institutional-grade controls.">
+    <title>Account Settings - PrimeBlock Fxtd</title>
+    <link rel="stylesheet" href="../css/main.css">
+  
+  <script type="module" async src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Fprimeblock8547back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.12"></script>
+  <script type="module" defer src="https://static.rocket.new/rocket-shot.js?v=0.0.2"></script>
+  </head>
+<body class="bg-background text-text-primary">
+    
+    <!-- Navigation Header -->
+    <header class="fixed top-0 left-0 right-0 z-50 glass border-b border-border">
+        <nav class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <!-- Logo -->
+                <a href="landing_page.html" class="flex items-center gap-3 group">
+                    <svg class="w-10 h-10" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="40" height="40" rx="8" fill="url(#logo-gradient)"/>
+                        <path d="M12 20L18 14L24 20L30 14" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M12 26L18 20L24 26L30 20" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        <defs>
+                            <linearGradient id="logo-gradient" x1="0" y1="0" x2="40" y2="40">
+                                <stop offset="0%" stop-color="#00D4FF"/>
+                                <stop offset="100%" stop-color="#0891B2"/>
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                    <div class="flex flex-col">
+                        <span class="text-headline-sm text-gradient-primary">PrimeBlock</span>
+                        <span class="text-body-xs text-text-secondary -mt-1">Fxtd</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden lg:flex items-center gap-8">
+                    <a href="user_dashboard.html" class="text-body-md text-text-secondary hover:text-primary transition-colors duration-base">Dashboard</a>
+                    <a href="trading_interface.html" class="text-body-md text-text-secondary hover:text-primary transition-colors duration-base">Trading</a>
+                    <a href="deposit.html" class="text-body-md text-text-secondary hover:text-primary transition-colors duration-base">Deposit</a>
+                    <a href="account_settings.html" class="text-body-md text-primary transition-colors duration-base">Settings</a>
+                </div>
+
+                <!-- User Menu -->
+                <div class="flex items-center gap-4">
+                    <div class="hidden sm:flex items-center gap-3 px-4 py-2 bg-surface rounded-lg">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_16e7b66b9-1766496824802.png" alt="User profile avatar" class="w-8 h-8 rounded-full object-cover" onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop'; this.onerror=null;">
+                        <span class="text-body-sm text-text-primary">Sarah Chen</span>
+                    </div>
+                    <a href="landing_page.html" class="btn-secondary text-body-sm">Sign Out</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="pt-24 pb-12">
+        <div class="container mx-auto px-6">
+            <!-- Page Header -->
+            <div class="mb-8 space-y-2">
+                <div class="flex items-center gap-2 text-body-sm text-text-tertiary mb-2">
+                    <a href="user_dashboard.html" class="hover:text-primary transition-colors duration-base">Dashboard</a>
+                    <img src="https://img.rocket.new/generatedImages/rocket_gen_img_15fb9a386-1768027314909.png" alt="Breadcrumb separator icon" class="w-4 h-4">
+                    <span class="text-text-primary">Account Settings</span>
+                </div>
+                <h1 class="text-display-sm text-text-primary">Account Settings</h1>
+                <p class="text-body-lg text-text-secondary">Manage your security, preferences, and API access</p>
+            </div>
+
+            <!-- Security Score Banner -->
+            <div class="mb-8 card-elevated bg-gradient-primary relative overflow-hidden">
+                <div class="absolute inset-0 opacity-10">
+                    <div class="absolute top-0 right-0 w-64 h-64 bg-white rounded-full blur-3xl"></div>
+                </div>
+                <div class="relative z-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+                    <div class="space-y-2">
+                        <div class="flex items-center gap-3">
+                            <img src="https://img.rocket.new/generatedImages/rocket_gen_img_13c6ab00a-1767716108966.png" alt="Security shield icon" class="w-10 h-10">
+                            <div>
+                                <h3 class="text-headline-md text-background">Security Score: Excellent</h3>
+                                <p class="text-body-md text-background/80">Your account is well protected with 95/100 security rating</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <div class="text-center">
+                            <div class="text-display-sm text-background font-mono">95</div>
+                            <div class="text-body-sm text-background/80">Score</div>
+                        </div>
+                        <button class="btn bg-background text-primary hover:bg-background-light text-body-sm">
+                            View Details
+                            <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1291fe4cd-1767542533390.png" alt="Arrow right icon" class="w-4 h-4 ml-2">
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Settings Navigation Tabs -->
+            <div class="mb-8 overflow-x-auto scrollbar-custom">
+                <div class="flex gap-2 border-b border-border min-w-max">
+                    <button class="px-6 py-3 text-body-md font-medium text-primary border-b-2 border-primary transition-colors duration-base" id="tab-profile">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1a22c4d82-1766504541083.png" alt="Profile tab icon" class="w-5 h-5 inline mr-2">
+                        Profile
+                    </button>
+                    <button class="px-6 py-3 text-body-md font-medium text-text-secondary hover:text-primary border-b-2 border-transparent hover:border-border transition-colors duration-base" id="tab-security">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1398298d5-1766476603039.png" alt="Security tab icon" class="w-5 h-5 inline mr-2">
+                        Security
+                    </button>
+                    <button class="px-6 py-3 text-body-md font-medium text-text-secondary hover:text-primary border-b-2 border-transparent hover:border-border transition-colors duration-base" id="tab-notifications">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1cada9e1f-1767446161189.png" alt="Notifications tab icon" class="w-5 h-5 inline mr-2">
+                        Notifications
+                    </button>
+                    <button class="px-6 py-3 text-body-md font-medium text-text-secondary hover:text-primary border-b-2 border-transparent hover:border-border transition-colors duration-base" id="tab-api">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1969fd0ee-1765447575973.png" alt="API tab icon" class="w-5 h-5 inline mr-2">
+                        API Keys
+                    </button>
+                    <button class="px-6 py-3 text-body-md font-medium text-text-secondary hover:text-primary border-b-2 border-transparent hover:border-border transition-colors duration-base" id="tab-privacy">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1e799a85e-1768329494190.png" alt="Privacy tab icon" class="w-5 h-5 inline mr-2">
+                        Privacy
+                    </button>
+                    <button class="px-6 py-3 text-body-md font-medium text-text-secondary hover:text-primary border-b-2 border-transparent hover:border-border transition-colors duration-base" id="tab-preferences">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1887c1582-1767678538720.png" alt="Preferences tab icon" class="w-5 h-5 inline mr-2">
+                        Preferences
+                    </button>
+                </div>
+            </div>
+
+            <div class="grid lg:grid-cols-3 gap-8">
+                <!-- Main Settings Content -->
+                <div class="lg:col-span-2 space-y-6">
+                    
+                    <!-- Profile Section -->
+                    <section id="profile-section" class="card-elevated space-y-6">
+                        <div class="flex items-center justify-between">
+                            <h2 class="text-headline-md text-text-primary">Profile Information</h2>
+                            <span class="badge-success text-body-xs">
+                                <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1f5e1da58-1767074237760.png" alt="Verified badge icon" class="w-4 h-4 mr-1">
+                                Verified
+                            </span>
+                        </div>
+
+                        <!-- Profile Photo -->
+                        <div class="flex items-start gap-6 p-6 bg-background rounded-lg">
+                            <img src="https://img.rocket.new/generatedImages/rocket_gen_img_12672b149-1763294392419.png" alt="User profile photo for Sarah Chen" class="w-24 h-24 rounded-full object-cover border-4 border-primary/20" onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop'; this.onerror=null;">
+                            <div class="flex-1 space-y-4">
+                                <div>
+                                    <h3 class="text-headline-sm text-text-primary mb-1">Profile Photo</h3>
+                                    <p class="text-body-sm text-text-secondary">Update your profile picture. Recommended size: 400x400px</p>
+                                </div>
+                                <div class="flex gap-3">
+                                    <button class="btn-primary text-body-sm">
+                                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1967dbfdc-1767623595298.png" alt="Upload icon" class="w-4 h-4 mr-2">
+                                        Upload New
+                                    </button>
+                                    <button class="btn-secondary text-body-sm">Remove</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Personal Information -->
+                        <div class="space-y-4">
+                            <h3 class="text-headline-sm text-text-primary">Personal Information</h3>
+                            <div class="grid md:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-body-sm text-text-secondary mb-2">Full Name</label>
+                                    <input type="text" value="Sarah Chen" class="input" placeholder="Enter your full name">
+                                </div>
+                                <div>
+                                    <label class="block text-body-sm text-text-secondary mb-2">Email Address</label>
+                                    <input type="email" value="sarah.chen@example.com" class="input" placeholder="Enter your email">
+                                </div>
+                                <div>
+                                    <label class="block text-body-sm text-text-secondary mb-2">Phone Number</label>
+                                    <input type="tel" value="+1 (555) 123-4567" class="input" placeholder="Enter your phone">
+                                </div>
+                                <div>
+                                    <label class="block text-body-sm text-text-secondary mb-2">Date of Birth</label>
+                                    <input type="date" value="1990-05-15" class="input">
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- KYC Verification Status -->
+                        <div class="p-6 bg-background rounded-lg space-y-4">
+                            <div class="flex items-center justify-between">
+                                <h3 class="text-headline-sm text-text-primary">KYC Verification</h3>
+                                <span class="badge-success text-body-xs">Level 3 Verified</span>
+                            </div>
+                            <div class="space-y-3">
+                                <div class="flex items-center justify-between p-4 bg-surface rounded-lg">
+                                    <div class="flex items-center gap-3">
+                                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_14aa6b663-1767603192942.png" alt="Completed verification step icon" class="w-6 h-6">
+                                        <div>
+                                            <div class="text-body-md text-text-primary">Identity Verification</div>
+                                            <div class="text-body-sm text-text-tertiary">Completed on Jan 10, 2026</div>
+                                        </div>
+                                    </div>
+                                    <span class="text-body-sm text-success">Approved</span>
+                                </div>
+                                <div class="flex items-center justify-between p-4 bg-surface rounded-lg">
+                                    <div class="flex items-center gap-3">
+                                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_14aa6b663-1767603192942.png" alt="Completed verification step icon" class="w-6 h-6">
+                                        <div>
+                                            <div class="text-body-md text-text-primary">Address Verification</div>
+                                            <div class="text-body-sm text-text-tertiary">Completed on Jan 12, 2026</div>
+                                        </div>
+                                    </div>
+                                    <span class="text-body-sm text-success">Approved</span>
+                                </div>
+                                <div class="flex items-center justify-between p-4 bg-surface rounded-lg">
+                                    <div class="flex items-center gap-3">
+                                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_14aa6b663-1767603192942.png" alt="Completed verification step icon" class="w-6 h-6">
+                                        <div>
+                                            <div class="text-body-md text-text-primary">Enhanced Due Diligence</div>
+                                            <div class="text-body-sm text-text-tertiary">Completed on Jan 15, 2026</div>
+                                        </div>
+                                    </div>
+                                    <span class="text-body-sm text-success">Approved</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="flex justify-end gap-3">
+                            <button class="btn-secondary text-body-md">Cancel</button>
+                            <button class="btn-primary text-body-md">Save Changes</button>
+                        </div>
+                    </section>
+
+                    <!-- Security Section -->
+                    <section id="security-section" class="card-elevated space-y-6 hidden">
+                        <h2 class="text-headline-md text-text-primary">Security Settings</h2>
+
+                        <!-- Two-Factor Authentication -->
+                        <div class="p-6 bg-background rounded-lg space-y-4">
+                            <div class="flex items-start justify-between">
+                                <div class="flex items-start gap-4">
+                                    <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1ffdf1f83-1768450420177.png" alt="Two-factor authentication icon" class="w-10 h-10">
+                                    <div>
+                                        <h3 class="text-headline-sm text-text-primary mb-1">Two-Factor Authentication (2FA)</h3>
+                                        <p class="text-body-md text-text-secondary">Add an extra layer of security to your account</p>
+                                        <div class="mt-3 space-y-2">
+                                            <div class="flex items-center gap-2">
+                                                <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1e6183b34-1767942974075.png" alt="Enabled feature icon" class="w-5 h-5">
+                                                <span class="text-body-sm text-success">Authenticator App Enabled</span>
+                                            </div>
+                                            <div class="flex items-center gap-2">
+                                                <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1e6183b34-1767942974075.png" alt="Enabled feature icon" class="w-5 h-5">
+                                                <span class="text-body-sm text-success">SMS Backup Enabled</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <button class="btn-secondary text-body-sm">Manage</button>
+                            </div>
+                        </div>
+
+                        <!-- Biometric Authentication -->
+                        <div class="p-6 bg-background rounded-lg space-y-4">
+                            <div class="flex items-start justify-between">
+                                <div class="flex items-start gap-4">
+                                    <img src="https://img.rocket.new/generatedImages/rocket_gen_img_19ffb5c59-1767341414119.png" alt="Biometric authentication icon" class="w-10 h-10">
+                                    <div>
+                                        <h3 class="text-headline-sm text-text-primary mb-1">Biometric Authentication</h3>
+                                        <p class="text-body-md text-text-secondary">Use fingerprint or face recognition for quick access</p>
+                                        <div class="mt-3 flex items-center gap-2">
+                                            <img src="https://img.rocket.new/generatedImages/rocket_gen_img_102f0f816-1768681142261.png" alt="Disabled feature icon" class="w-5 h-5">
+                                            <span class="text-body-sm text-text-tertiary">Not Configured</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <button class="btn-primary text-body-sm">Enable</button>
+                            </div>
+                        </div>
+
+                        <!-- Password Management -->
+                        <div class="p-6 bg-background rounded-lg space-y-4">
+                            <h3 class="text-headline-sm text-text-primary">Change Password</h3>
+                            <div class="space-y-4">
+                                <div>
+                                    <label class="block text-body-sm text-text-secondary mb-2">Current Password</label>
+                                    <input type="password" class="input" placeholder="Enter current password">
+                                </div>
+                                <div>
+                                    <label class="block text-body-sm text-text-secondary mb-2">New Password</label>
+                                    <input type="password" class="input" placeholder="Enter new password">
+                                </div>
+                                <div>
+                                    <label class="block text-body-sm text-text-secondary mb-2">Confirm New Password</label>
+                                    <input type="password" class="input" placeholder="Confirm new password">
+                                </div>
+                                <button class="btn-primary text-body-sm">Update Password</button>
+                            </div>
+                        </div>
+
+                        <!-- Session Management -->
+                        <div class="p-6 bg-background rounded-lg space-y-4">
+                            <div class="flex items-center justify-between">
+                                <h3 class="text-headline-sm text-text-primary">Active Sessions</h3>
+                                <button class="text-body-sm text-error hover:text-error-600 transition-colors duration-base">Terminate All</button>
+                            </div>
+                            <div class="space-y-3">
+                                <div class="flex items-center justify-between p-4 bg-surface rounded-lg">
+                                    <div class="flex items-center gap-3">
+                                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_10ac77d20-1765039662744.png" alt="Desktop device icon" class="w-8 h-8">
+                                        <div>
+                                            <div class="text-body-md text-text-primary">Chrome on Windows</div>
+                                            <div class="text-body-sm text-text-tertiary">New York, USA • Current Session</div>
+                                        </div>
+                                    </div>
+                                    <span class="badge-success text-body-xs">Active</span>
+                                </div>
+                                <div class="flex items-center justify-between p-4 bg-surface rounded-lg">
+                                    <div class="flex items-center gap-3">
+                                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_117036f52-1766722224674.png" alt="Mobile device icon" class="w-8 h-8">
+                                        <div>
+                                            <div class="text-body-md text-text-primary">Safari on iPhone</div>
+                                            <div class="text-body-sm text-text-tertiary">New York, USA • 2 hours ago</div>
+                                        </div>
+                                    </div>
+                                    <button class="text-body-sm text-error hover:text-error-600 transition-colors duration-base">Revoke</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Login History -->
+                        <div class="p-6 bg-background rounded-lg space-y-4">
+                            <h3 class="text-headline-sm text-text-primary">Recent Login Activity</h3>
+                            <div class="space-y-3">
+                                <div class="flex items-center justify-between p-4 bg-surface rounded-lg">
+                                    <div class="flex items-center gap-3">
+                                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1ae2f0d79-1768183053091.png" alt="Successful login icon" class="w-6 h-6">
+                                        <div>
+                                            <div class="text-body-md text-text-primary">Successful Login</div>
+                                            <div class="text-body-sm text-text-tertiary">Jan 17, 2026 at 2:45 PM • New York, USA</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="flex items-center justify-between p-4 bg-surface rounded-lg">
+                                    <div class="flex items-center gap-3">
+                                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1ae2f0d79-1768183053091.png" alt="Successful login icon" class="w-6 h-6">
+                                        <div>
+                                            <div class="text-body-md text-text-primary">Successful Login</div>
+                                            <div class="text-body-sm text-text-tertiary">Jan 16, 2026 at 9:30 AM • New York, USA</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Withdrawal Address Management -->
+                        <div class="p-6 bg-background rounded-lg space-y-4">
+                            <div class="flex items-center justify-between">
+                                <h3 class="text-headline-sm text-text-primary">Withdrawal Addresses</h3>
+                                <button class="btn-primary text-body-sm">
+                                    <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1025baf95-1767056477370.png" alt="Add icon" class="w-4 h-4 mr-2">
+                                    Add Address
+                                </button>
+                            </div>
+                            <div class="space-y-3">
+                                <div class="flex items-center justify-between p-4 bg-surface rounded-lg">
+                                    <div class="flex items-center gap-3">
+                                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1c261f493-1767863464105.png" alt="Bitcoin cryptocurrency icon" class="w-8 h-8 rounded-full" onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop'; this.onerror=null;">
+                                        <div>
+                                            <div class="text-body-md text-text-primary">Bitcoin Address</div>
+                                            <div class="text-body-sm text-text-tertiary font-mono">bc1q...xyz789</div>
+                                        </div>
+                                    </div>
+                                    <button class="text-body-sm text-error hover:text-error-600 transition-colors duration-base">Remove</button>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Notifications Section -->
+                    <section id="notifications-section" class="card-elevated space-y-6 hidden">
+                        <h2 class="text-headline-md text-text-primary">Notification Preferences</h2>
+
+                        <!-- Email Notifications -->
+                        <div class="p-6 bg-background rounded-lg space-y-4">
+                            <div class="flex items-center justify-between">
+                                <h3 class="text-headline-sm text-text-primary">Email Notifications</h3>
+                                <label class="relative inline-flex items-center cursor-pointer">
+                                    <input type="checkbox" checked class="sr-only peer">
+                                    <div class="w-11 h-6 bg-surface peer-focus:ring-2 peer-focus:ring-primary rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-0.5 after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+                                </label>
+                            </div>
+                            <div class="space-y-3">
+                                <div class="flex items-center justify-between p-4 bg-surface rounded-lg">
+                                    <div class="flex items-center gap-3">
+                                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_127f07831-1766750900726.png" alt="Price alert icon" class="w-6 h-6">
+                                        <div>
+                                            <div class="text-body-md text-text-primary">Price Alerts</div>
+                                            <div class="text-body-sm text-text-tertiary">Get notified when prices hit your targets</div>
+                                        </div>
+                                    </div>
+                                    <label class="relative inline-flex items-center cursor-pointer">
+                                        <input type="checkbox" checked class="sr-only peer">
+                                        <div class="w-11 h-6 bg-surface-light peer-focus:ring-2 peer-focus:ring-primary rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-0.5 after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+                                    </label>
+                                </div>
+                                <div class="flex items-center justify-between p-4 bg-surface rounded-lg">
+                                    <div class="flex items-center gap-3">
+                                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_176ed2e8c-1768681141381.png" alt="Trade execution icon" class="w-6 h-6">
+                                        <div>
+                                            <div class="text-body-md text-text-primary">Trade Executions</div>
+                                            <div class="text-body-sm text-text-tertiary">Confirmations for completed trades</div>
+                                        </div>
+                                    </div>
+                                    <label class="relative inline-flex items-center cursor-pointer">
+                                        <input type="checkbox" checked class="sr-only peer">
+                                        <div class="w-11 h-6 bg-surface-light peer-focus:ring-2 peer-focus:ring-primary rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-0.5 after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+                                    </label>
+                                </div>
+                                <div class="flex items-center justify-between p-4 bg-surface rounded-lg">
+                                    <div class="flex items-center gap-3">
+                                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_16f9ead79-1767883338415.png" alt="Security alert icon" class="w-6 h-6">
+                                        <div>
+                                            <div class="text-body-md text-text-primary">Security Alerts</div>
+                                            <div class="text-body-sm text-text-tertiary">Important account security notifications</div>
+                                        </div>
+                                    </div>
+                                    <label class="relative inline-flex items-center cursor-pointer">
+                                        <input type="checkbox" checked class="sr-only peer">
+                                        <div class="w-11 h-6 bg-surface-light peer-focus:ring-2 peer-focus:ring-primary rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-0.5 after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+                                    </label>
+                                </div>
+                                <div class="flex items-center justify-between p-4 bg-surface rounded-lg">
+                                    <div class="flex items-center gap-3">
+                                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1d5e60d71-1767786242199.png" alt="Platform updates icon" class="w-6 h-6">
+                                        <div>
+                                            <div class="text-body-md text-text-primary">Platform Updates</div>
+                                            <div class="text-body-sm text-text-tertiary">New features and announcements</div>
+                                        </div>
+                                    </div>
+                                    <label class="relative inline-flex items-center cursor-pointer">
+                                        <input type="checkbox" class="sr-only peer">
+                                        <div class="w-11 h-6 bg-surface-light peer-focus:ring-2 peer-focus:ring-primary rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-0.5 after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- SMS Notifications -->
+                        <div class="p-6 bg-background rounded-lg space-y-4">
+                            <div class="flex items-center justify-between">
+                                <h3 class="text-headline-sm text-text-primary">SMS Notifications</h3>
+                                <label class="relative inline-flex items-center cursor-pointer">
+                                    <input type="checkbox" checked class="sr-only peer">
+                                    <div class="w-11 h-6 bg-surface peer-focus:ring-2 peer-focus:ring-primary rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-0.5 after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+                                </label>
+                            </div>
+                            <div class="space-y-3">
+                                <div class="flex items-center justify-between p-4 bg-surface rounded-lg">
+                                    <div class="flex items-center gap-3">
+                                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_16f9ead79-1767883338415.png" alt="Security alert icon" class="w-6 h-6">
+                                        <div>
+                                            <div class="text-body-md text-text-primary">Security Alerts Only</div>
+                                            <div class="text-body-sm text-text-tertiary">Critical security notifications via SMS</div>
+                                        </div>
+                                    </div>
+                                    <label class="relative inline-flex items-center cursor-pointer">
+                                        <input type="checkbox" checked class="sr-only peer">
+                                        <div class="w-11 h-6 bg-surface-light peer-focus:ring-2 peer-focus:ring-primary rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-0.5 after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Push Notifications -->
+                        <div class="p-6 bg-background rounded-lg space-y-4">
+                            <div class="flex items-center justify-between">
+                                <h3 class="text-headline-sm text-text-primary">Push Notifications</h3>
+                                <label class="relative inline-flex items-center cursor-pointer">
+                                    <input type="checkbox" checked class="sr-only peer">
+                                    <div class="w-11 h-6 bg-surface peer-focus:ring-2 peer-focus:ring-primary rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-0.5 after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+                                </label>
+                            </div>
+                            <div class="space-y-3">
+                                <div class="flex items-center justify-between p-4 bg-surface rounded-lg">
+                                    <div class="flex items-center gap-3">
+                                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_19410c066-1767710222920.png" alt="Price movement icon" class="w-6 h-6">
+                                        <div>
+                                            <div class="text-body-md text-text-primary">Price Movements</div>
+                                            <div class="text-body-sm text-text-tertiary">Real-time price change alerts</div>
+                                        </div>
+                                    </div>
+                                    <label class="relative inline-flex items-center cursor-pointer">
+                                        <input type="checkbox" checked class="sr-only peer">
+                                        <div class="w-11 h-6 bg-surface-light peer-focus:ring-2 peer-focus:ring-primary rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-0.5 after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+                                    </label>
+                                </div>
+                                <div class="flex items-center justify-between p-4 bg-surface rounded-lg">
+                                    <div class="flex items-center gap-3">
+                                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1f35ec736-1768681142782.png" alt="Social trading icon" class="w-6 h-6">
+                                        <div>
+                                            <div class="text-body-md text-text-primary">Social Trading Updates</div>
+                                            <div class="text-body-sm text-text-tertiary">Expert trader signals and activity</div>
+                                        </div>
+                                    </div>
+                                    <label class="relative inline-flex items-center cursor-pointer">
+                                        <input type="checkbox" checked class="sr-only peer">
+                                        <div class="w-11 h-6 bg-surface-light peer-focus:ring-2 peer-focus:ring-primary rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-0.5 after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- API Keys Section -->
+                    <section id="api-section" class="card-elevated space-y-6 hidden">
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <h2 class="text-headline-md text-text-primary mb-2">API Key Management</h2>
+                                <p class="text-body-md text-text-secondary">Create and manage API keys for programmatic trading</p>
+                            </div>
+                            <button class="btn-primary text-body-sm">
+                                <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1025baf95-1767056477370.png" alt="Add icon" class="w-4 h-4 mr-2">
+                                Create New Key
+                            </button>
+                        </div>
+
+                        <!-- API Documentation Link -->
+                        <div class="p-6 bg-gradient-primary rounded-lg relative overflow-hidden">
+                            <div class="absolute inset-0 opacity-10">
+                                <div class="absolute top-0 right-0 w-48 h-48 bg-white rounded-full blur-3xl"></div>
+                            </div>
+                            <div class="relative z-10 flex items-center justify-between">
+                                <div class="space-y-2">
+                                    <h3 class="text-headline-sm text-background">API Documentation</h3>
+                                    <p class="text-body-md text-background/80">Learn how to integrate with our trading API</p>
+                                </div>
+                                <button class="btn bg-background text-primary hover:bg-background-light text-body-sm">
+                                    View Docs
+                                    <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1291fe4cd-1767542533390.png" alt="Arrow right icon" class="w-4 h-4 ml-2">
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Active API Keys -->
+                        <div class="space-y-4">
+                            <h3 class="text-headline-sm text-text-primary">Active API Keys</h3>
+                            <div class="space-y-3">
+                                <div class="p-6 bg-background rounded-lg space-y-4">
+                                    <div class="flex items-start justify-between">
+                                        <div class="space-y-2">
+                                            <div class="flex items-center gap-3">
+                                                <h4 class="text-body-md font-medium text-text-primary">Trading Bot Key</h4>
+                                                <span class="badge-success text-body-xs">Active</span>
+                                            </div>
+                                            <div class="text-body-sm text-text-tertiary">Created on Jan 10, 2026</div>
+                                            <div class="flex items-center gap-2 text-body-sm text-text-secondary">
+                                                <img src="https://img.rocket.new/generatedImages/rocket_gen_img_101da2364-1767993429580.png" alt="API key icon" class="w-4 h-4">
+                                                <span class="font-mono">pk_live_51H...xyz789</span>
+                                                <button class="text-primary hover:text-primary-600 transition-colors duration-base">
+                                                    <img src="https://img.rocket.new/generatedImages/rocket_gen_img_12066889d-1767087204705.png" alt="Copy icon" class="w-4 h-4">
+                                                </button>
+                                            </div>
+                                        </div>
+                                        <button class="text-body-sm text-error hover:text-error-600 transition-colors duration-base">Revoke</button>
+                                    </div>
+                                    <div class="grid grid-cols-3 gap-4 pt-4 border-t border-border">
+                                        <div>
+                                            <div class="text-body-xs text-text-tertiary mb-1">Permissions</div>
+                                            <div class="text-body-sm text-text-primary">Read, Trade</div>
+                                        </div>
+                                        <div>
+                                            <div class="text-body-xs text-text-tertiary mb-1">Last Used</div>
+                                            <div class="text-body-sm text-text-primary">2 hours ago</div>
+                                        </div>
+                                        <div>
+                                            <div class="text-body-xs text-text-tertiary mb-1">API Calls</div>
+                                            <div class="text-body-sm text-text-primary">1,247 today</div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="p-6 bg-background rounded-lg space-y-4">
+                                    <div class="flex items-start justify-between">
+                                        <div class="space-y-2">
+                                            <div class="flex items-center gap-3">
+                                                <h4 class="text-body-md font-medium text-text-primary">Portfolio Tracker</h4>
+                                                <span class="badge-success text-body-xs">Active</span>
+                                            </div>
+                                            <div class="text-body-sm text-text-tertiary">Created on Dec 28, 2025</div>
+                                            <div class="flex items-center gap-2 text-body-sm text-text-secondary">
+                                                <img src="https://img.rocket.new/generatedImages/rocket_gen_img_101da2364-1767993429580.png" alt="API key icon" class="w-4 h-4">
+                                                <span class="font-mono">pk_live_51H...abc123</span>
+                                                <button class="text-primary hover:text-primary-600 transition-colors duration-base">
+                                                    <img src="https://img.rocket.new/generatedImages/rocket_gen_img_12066889d-1767087204705.png" alt="Copy icon" class="w-4 h-4">
+                                                </button>
+                                            </div>
+                                        </div>
+                                        <button class="text-body-sm text-error hover:text-error-600 transition-colors duration-base">Revoke</button>
+                                    </div>
+                                    <div class="grid grid-cols-3 gap-4 pt-4 border-t border-border">
+                                        <div>
+                                            <div class="text-body-xs text-text-tertiary mb-1">Permissions</div>
+                                            <div class="text-body-sm text-text-primary">Read Only</div>
+                                        </div>
+                                        <div>
+                                            <div class="text-body-xs text-text-tertiary mb-1">Last Used</div>
+                                            <div class="text-body-sm text-text-primary">5 minutes ago</div>
+                                        </div>
+                                        <div>
+                                            <div class="text-body-xs text-text-tertiary mb-1">API Calls</div>
+                                            <div class="text-body-sm text-text-primary">342 today</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- API Usage Statistics -->
+                        <div class="p-6 bg-background rounded-lg space-y-4">
+                            <h3 class="text-headline-sm text-text-primary">API Usage Statistics</h3>
+                            <div class="grid md:grid-cols-3 gap-6">
+                                <div class="space-y-2">
+                                    <div class="text-body-sm text-text-tertiary">Total API Calls Today</div>
+                                    <div class="text-headline-md text-primary font-mono">1,589</div>
+                                    <div class="text-body-xs text-success flex items-center gap-1">
+                                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1e04046f5-1766745652196.png" alt="Increase indicator" class="w-3 h-3">
+                                        +12% from yesterday
+                                    </div>
+                                </div>
+                                <div class="space-y-2">
+                                    <div class="text-body-sm text-text-tertiary">Rate Limit</div>
+                                    <div class="text-headline-md text-text-primary font-mono">5,000/hr</div>
+                                    <div class="text-body-xs text-text-secondary">32% utilized</div>
+                                </div>
+                                <div class="space-y-2">
+                                    <div class="text-body-sm text-text-tertiary">Success Rate</div>
+                                    <div class="text-headline-md text-success font-mono">99.8%</div>
+                                    <div class="text-body-xs text-text-secondary">3 errors today</div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Privacy Section -->
+                    <section id="privacy-section" class="card-elevated space-y-6 hidden">
+                        <h2 class="text-headline-md text-text-primary">Privacy Settings</h2>
+
+                        <!-- Data Sharing -->
+                        <div class="p-6 bg-background rounded-lg space-y-4">
+                            <h3 class="text-headline-sm text-text-primary">Data Sharing Preferences</h3>
+                            <div class="space-y-3">
+                                <div class="flex items-center justify-between p-4 bg-surface rounded-lg">
+                                    <div class="flex items-center gap-3">
+                                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1f35ec736-1768681142782.png" alt="Social trading icon" class="w-6 h-6">
+                                        <div>
+                                            <div class="text-body-md text-text-primary">Social Trading Profile</div>
+                                            <div class="text-body-sm text-text-tertiary">Show your trading activity to other users</div>
+                                        </div>
+                                    </div>
+                                    <label class="relative inline-flex items-center cursor-pointer">
+                                        <input type="checkbox" checked class="sr-only peer">
+                                        <div class="w-11 h-6 bg-surface-light peer-focus:ring-2 peer-focus:ring-primary rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-0.5 after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+                                    </label>
+                                </div>
+                                <div class="flex items-center justify-between p-4 bg-surface rounded-lg">
+                                    <div class="flex items-center gap-3">
+                                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_14a6106c0-1766990282240.png" alt="Analytics icon" class="w-6 h-6">
+                                        <div>
+                                            <div class="text-body-md text-text-primary">Analytics & Performance</div>
+                                            <div class="text-body-sm text-text-tertiary">Help improve platform with usage data</div>
+                                        </div>
+                                    </div>
+                                    <label class="relative inline-flex items-center cursor-pointer">
+                                        <input type="checkbox" checked class="sr-only peer">
+                                        <div class="w-11 h-6 bg-surface-light peer-focus:ring-2 peer-focus:ring-primary rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-0.5 after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+                                    </label>
+                                </div>
+                                <div class="flex items-center justify-between p-4 bg-surface rounded-lg">
+                                    <div class="flex items-center gap-3">
+                                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1f6b8c524-1767648023291.png" alt="Marketing icon" class="w-6 h-6">
+                                        <div>
+                                            <div class="text-body-md text-text-primary">Marketing Communications</div>
+                                            <div class="text-body-sm text-text-tertiary">Receive promotional offers and updates</div>
+                                        </div>
+                                    </div>
+                                    <label class="relative inline-flex items-center cursor-pointer">
+                                        <input type="checkbox" class="sr-only peer">
+                                        <div class="w-11 h-6 bg-surface-light peer-focus:ring-2 peer-focus:ring-primary rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-0.5 after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Data Export -->
+                        <div class="p-6 bg-background rounded-lg space-y-4">
+                            <div class="flex items-start justify-between">
+                                <div>
+                                    <h3 class="text-headline-sm text-text-primary mb-2">Export Your Data</h3>
+                                    <p class="text-body-md text-text-secondary">Download a copy of your account data and trading history</p>
+                                </div>
+                                <button class="btn-secondary text-body-sm">
+                                    <img src="https://img.rocket.new/generatedImages/rocket_gen_img_146cfa0c8-1764649038136.png" alt="Download icon" class="w-4 h-4 mr-2">
+                                    Request Export
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Account Closure -->
+                        <div class="p-6 bg-background rounded-lg border border-error/20 space-y-4">
+                            <div class="flex items-start gap-4">
+                                <img src="https://img.rocket.new/generatedImages/rocket_gen_img_142fd6c6c-1767680007883.png" alt="Warning icon" class="w-8 h-8">
+                                <div class="flex-1">
+                                    <h3 class="text-headline-sm text-error mb-2">Close Account</h3>
+                                    <p class="text-body-md text-text-secondary mb-4">Permanently delete your account and all associated data. This action cannot be undone.</p>
+                                    <button class="btn bg-error text-background hover:bg-error-600 text-body-sm">
+                                        Close My Account
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Preferences Section -->
+                    <section id="preferences-section" class="card-elevated space-y-6 hidden">
+                        <h2 class="text-headline-md text-text-primary">Regional Preferences</h2>
+
+                        <!-- Language & Region -->
+                        <div class="p-6 bg-background rounded-lg space-y-4">
+                            <h3 class="text-headline-sm text-text-primary">Language & Region</h3>
+                            <div class="grid md:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-body-sm text-text-secondary mb-2">Language</label>
+                                    <select class="input">
+                                        <option selected>English (US)</option>
+                                        <option>English (UK)</option>
+                                        <option>Spanish</option>
+                                        <option>French</option>
+                                        <option>German</option>
+                                        <option>Japanese</option>
+                                        <option>Chinese (Simplified)</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="block text-body-sm text-text-secondary mb-2">Time Zone</label>
+                                    <select class="input">
+                                        <option selected>Eastern Time (ET)</option>
+                                        <option>Pacific Time (PT)</option>
+                                        <option>Central Time (CT)</option>
+                                        <option>Mountain Time (MT)</option>
+                                        <option>UTC</option>
+                                        <option>London (GMT)</option>
+                                        <option>Tokyo (JST)</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Currency Display -->
+                        <div class="p-6 bg-background rounded-lg space-y-4">
+                            <h3 class="text-headline-sm text-text-primary">Currency Display</h3>
+                            <div class="grid md:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-body-sm text-text-secondary mb-2">Primary Currency</label>
+                                    <select class="input">
+                                        <option selected>USD - US Dollar</option>
+                                        <option>EUR - Euro</option>
+                                        <option>GBP - British Pound</option>
+                                        <option>JPY - Japanese Yen</option>
+                                        <option>AUD - Australian Dollar</option>
+                                        <option>CAD - Canadian Dollar</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="block text-body-sm text-text-secondary mb-2">Number Format</label>
+                                    <select class="input">
+                                        <option selected>1,234.56 (US Standard)</option>
+                                        <option>1.234,56 (European)</option>
+                                        <option>1 234,56 (French)</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Dashboard Customization -->
+                        <div class="p-6 bg-background rounded-lg space-y-4">
+                            <h3 class="text-headline-sm text-text-primary">Dashboard Customization</h3>
+                            <div class="space-y-3">
+                                <div class="flex items-center justify-between p-4 bg-surface rounded-lg">
+                                    <div class="flex items-center gap-3">
+                                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1e00ec465-1767353528249.png" alt="Chart icon" class="w-6 h-6">
+                                        <div>
+                                            <div class="text-body-md text-text-primary">Show Portfolio Chart</div>
+                                            <div class="text-body-sm text-text-tertiary">Display performance chart on dashboard</div>
+                                        </div>
+                                    </div>
+                                    <label class="relative inline-flex items-center cursor-pointer">
+                                        <input type="checkbox" checked class="sr-only peer">
+                                        <div class="w-11 h-6 bg-surface-light peer-focus:ring-2 peer-focus:ring-primary rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-0.5 after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+                                    </label>
+                                </div>
+                                <div class="flex items-center justify-between p-4 bg-surface rounded-lg">
+                                    <div class="flex items-center gap-3">
+                                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_165a879d1-1768681143682.png" alt="Price ticker icon" class="w-6 h-6">
+                                        <div>
+                                            <div class="text-body-md text-text-primary">Live Price Ticker</div>
+                                            <div class="text-body-sm text-text-tertiary">Show real-time price updates</div>
+                                        </div>
+                                    </div>
+                                    <label class="relative inline-flex items-center cursor-pointer">
+                                        <input type="checkbox" checked class="sr-only peer">
+                                        <div class="w-11 h-6 bg-surface-light peer-focus:ring-2 peer-focus:ring-primary rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-0.5 after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+                                    </label>
+                                </div>
+                                <div class="flex items-center justify-between p-4 bg-surface rounded-lg">
+                                    <div class="flex items-center gap-3">
+                                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1252cdfd7-1767889433792.png" alt="Social feed icon" class="w-6 h-6">
+                                        <div>
+                                            <div class="text-body-md text-text-primary">Social Trading Feed</div>
+                                            <div class="text-body-sm text-text-tertiary">Display expert trader activity</div>
+                                        </div>
+                                    </div>
+                                    <label class="relative inline-flex items-center cursor-pointer">
+                                        <input type="checkbox" checked class="sr-only peer">
+                                        <div class="w-11 h-6 bg-surface-light peer-focus:ring-2 peer-focus:ring-primary rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-0.5 after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Date Format -->
+                        <div class="p-6 bg-background rounded-lg space-y-4">
+                            <h3 class="text-headline-sm text-text-primary">Date & Time Format</h3>
+                            <div class="grid md:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-body-sm text-text-secondary mb-2">Date Format</label>
+                                    <select class="input">
+                                        <option selected>MM/DD/YYYY (US)</option>
+                                        <option>DD/MM/YYYY (European)</option>
+                                        <option>YYYY-MM-DD (ISO)</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="block text-body-sm text-text-secondary mb-2">Time Format</label>
+                                    <select class="input">
+                                        <option selected>12-hour (AM/PM)</option>
+                                        <option>24-hour</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="flex justify-end gap-3">
+                            <button class="btn-secondary text-body-md">Reset to Defaults</button>
+                            <button class="btn-primary text-body-md">Save Preferences</button>
+                        </div>
+                    </section>
+
+                </div>
+
+                <!-- Sidebar -->
+                <div class="space-y-6">
+                    <!-- Account Verification Progress -->
+                    <div class="card-elevated space-y-4">
+                        <h3 class="text-headline-sm text-text-primary">Verification Progress</h3>
+                        <div class="space-y-3">
+                            <div class="flex items-center justify-between">
+                                <span class="text-body-sm text-text-secondary">Account Level</span>
+                                <span class="badge-success text-body-xs">Level 3</span>
+                            </div>
+                            <div class="w-full bg-surface rounded-full h-2">
+                                <div class="bg-gradient-primary h-2 rounded-full" style="width: 100%"></div>
+                            </div>
+                            <div class="space-y-2">
+                                <div class="flex items-center gap-2 text-body-sm text-success">
+                                    <img src="https://img.rocket.new/generatedImages/rocket_gen_img_10d875ff2-1766817002058.png" alt="Completed step icon" class="w-4 h-4">
+                                    Email Verified
+                                </div>
+                                <div class="flex items-center gap-2 text-body-sm text-success">
+                                    <img src="https://img.rocket.new/generatedImages/rocket_gen_img_10d875ff2-1766817002058.png" alt="Completed step icon" class="w-4 h-4">
+                                    Phone Verified
+                                </div>
+                                <div class="flex items-center gap-2 text-body-sm text-success">
+                                    <img src="https://img.rocket.new/generatedImages/rocket_gen_img_10d875ff2-1766817002058.png" alt="Completed step icon" class="w-4 h-4">
+                                    Identity Verified
+                                </div>
+                                <div class="flex items-center gap-2 text-body-sm text-success">
+                                    <img src="https://img.rocket.new/generatedImages/rocket_gen_img_10d875ff2-1766817002058.png" alt="Completed step icon" class="w-4 h-4">
+                                    Address Verified
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Quick Actions -->
+                    <div class="card-elevated space-y-4">
+                        <h3 class="text-headline-sm text-text-primary">Quick Actions</h3>
+                        <div class="space-y-2">
+                            <a href="user_dashboard.html" class="flex items-center gap-3 p-3 bg-background rounded-lg hover:bg-surface-light transition-colors duration-base">
+                                <img src="https://img.rocket.new/generatedImages/rocket_gen_img_146cfa0c8-1764649038136.png" alt="Download icon" class="w-5 h-5">
+                                <span class="text-body-md text-text-primary">Download Mobile App</span>
+                            </a>
+                            <a href="user_dashboard.html" class="flex items-center gap-3 p-3 bg-background rounded-lg hover:bg-surface-light transition-colors duration-base">
+                                <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1d2fe914c-1768331310011.png" alt="Referral icon" class="w-5 h-5">
+                                <span class="text-body-md text-text-primary">Refer a Friend</span>
+                            </a>
+                            <a href="user_dashboard.html" class="flex items-center gap-3 p-3 bg-background rounded-lg hover:bg-surface-light transition-colors duration-base">
+                                <img src="https://img.rocket.new/generatedImages/rocket_gen_img_125e434bd-1767936669711.png" alt="Help icon" class="w-5 h-5">
+                                <span class="text-body-md text-text-primary">Help Center</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Support Contact -->
+                    <div class="card-elevated bg-gradient-primary relative overflow-hidden">
+                        <div class="absolute inset-0 opacity-10">
+                            <div class="absolute bottom-0 right-0 w-32 h-32 bg-white rounded-full blur-3xl"></div>
+                        </div>
+                        <div class="relative z-10 space-y-4">
+                            <img src="https://img.rocket.new/generatedImages/rocket_gen_img_177aaac93-1764650946690.png" alt="Customer support headset icon" class="w-12 h-12">
+                            <div>
+                                <h3 class="text-headline-sm text-background mb-2">Need Help?</h3>
+                                <p class="text-body-md text-background/80 mb-4">Our support team is available 24/7 to assist you</p>
+                            </div>
+                            <button class="btn bg-background text-primary hover:bg-background-light w-full text-body-sm">
+                                Contact Support
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Backup & Recovery -->
+                    <div class="card-elevated space-y-4">
+                        <h3 class="text-headline-sm text-text-primary">Backup & Recovery</h3>
+                        <div class="space-y-3">
+                            <button class="flex items-center justify-between w-full p-3 bg-background rounded-lg hover:bg-surface-light transition-colors duration-base">
+                                <div class="flex items-center gap-3">
+                                    <img src="https://img.rocket.new/generatedImages/rocket_gen_img_147fa5613-1767745664184.png" alt="Backup icon" class="w-5 h-5">
+                                    <span class="text-body-md text-text-primary">Backup Codes</span>
+                                </div>
+                                <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1aa2f0d13-1766515852501.png" alt="Chevron right icon" class="w-4 h-4">
+                            </button>
+                            <button class="flex items-center justify-between w-full p-3 bg-background rounded-lg hover:bg-surface-light transition-colors duration-base">
+                                <div class="flex items-center gap-3">
+                                    <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1f991b681-1766757340738.png" alt="Recovery key icon" class="w-5 h-5">
+                                    <span class="text-body-md text-text-primary">Recovery Options</span>
+                                </div>
+                                <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1aa2f0d13-1766515852501.png" alt="Chevron right icon" class="w-4 h-4">
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-surface border-t border-border py-8 mt-12">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-body-sm text-text-tertiary">
+                    © 2026 PrimeBlock Fxtd. All Rights Reserved.
+                </p>
+                <div class="flex flex-wrap gap-6 text-body-sm text-text-tertiary">
+                    <a href="javascript:void(0)" class="hover:text-primary transition-colors duration-base">Terms of Service</a>
+                    <a href="javascript:void(0)" class="hover:text-primary transition-colors duration-base">Privacy Policy</a>
+                    <a href="javascript:void(0)" class="hover:text-primary transition-colors duration-base">Risk Disclosure</a>
+                    <a href="javascript:void(0)" class="hover:text-primary transition-colors duration-base">Contact Support</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Tab Navigation
+        const tabs = {
+            'tab-profile': 'profile-section',
+            'tab-security': 'security-section',
+            'tab-notifications': 'notifications-section',
+            'tab-api': 'api-section',
+            'tab-privacy': 'privacy-section',
+            'tab-preferences': 'preferences-section'
+        };
+
+        Object.keys(tabs).forEach(tabId => {
+            document.getElementById(tabId).addEventListener('click', function() {
+                // Hide all sections
+                Object.values(tabs).forEach(sectionId => {
+                    document.getElementById(sectionId).classList.add('hidden');
+                });
+                
+                // Remove active state from all tabs
+                Object.keys(tabs).forEach(id => {
+                    const tab = document.getElementById(id);
+                    tab.classList.remove('text-primary', 'border-primary');
+                    tab.classList.add('text-text-secondary', 'border-transparent');
+                });
+                
+                // Show selected section
+                document.getElementById(tabs[tabId]).classList.remove('hidden');
+                
+                // Add active state to clicked tab
+                this.classList.remove('text-text-secondary', 'border-transparent');
+                this.classList.add('text-primary', 'border-primary');
+            });
+        });
+    </script>
+<script id="dhws-dataInjector" src="../public/dhws-data-injector.js"></script>
+</body>
+</html>
